@@ -1,60 +1,66 @@
 {
-  "ts": "2026-12-01T06:50:57.667Z",
+  "ts": "2026-12-02T03:50:39.714Z",
   "liveOff": true,
   "paper": true,
   "go": false,
   "hz": 1,
   "tickers": 543,
-  "preQuote": 11,
+  "preQuote": 8,
   "full": 4,
   "quoted": 0,
   "quotedNames": [],
   "filled": 0,
   "paperPnl": 0,
   "reasons": {
-    "TAPE_PENDING": 3,
+    "TAPE_PENDING": 2,
+    "WOULD_CROSS": 1,
     "VPIN_HALT": 1
   },
-  "ms": 1136,
+  "ms": 1139,
   "scored": [
     {
-      "symbol": "AKE-USDT-SWAP",
-      "preH": 0.0768782760625566,
-      "spread": 11.64822364589302,
+      "symbol": "AEON-USDT-SWAP",
+      "preH": 0.041570438799611864,
+      "spread": 11.547344110856034,
       "quote": false,
       "reason": "TAPE_PENDING"
     },
     {
-      "symbol": "EDGE-USDT-SWAP",
-      "preH": 0.06425391910229727,
-      "spread": 11.612154054577994,
+      "symbol": "MET-USDT-SWAP",
+      "preH": 0.03458213256495668,
+      "spread": 11.527377521614163,
       "quote": false,
       "reason": "TAPE_PENDING"
     },
     {
-      "symbol": "ARX-USDT-SWAP",
-      "preH": -0.08062709966394177,
-      "spread": 11.198208286674452,
+      "symbol": "MERL-USDT-SWAP",
+      "preH": 0.016064257027948337,
+      "spread": 11.47446930579414,
       "quote": false,
-      "reason": "TAPE_PENDING"
+      "reason": "WOULD_CROSS",
+      "harvestBps": null,
+      "vpin": 0.8481,
+      "fillCount": 0,
+      "netPnl": 0,
+      "captureReason": "WOULD_CROSS"
     },
     {
-      "symbol": "NES-USDT-SWAP",
-      "preH": -0.08501118568221555,
-      "spread": 11.185682326622242,
+      "symbol": "SOON-USDT-SWAP",
+      "preH": -0.02799319084517249,
+      "spread": 11.348590883299508,
       "quote": false,
       "reason": "VPIN_HALT",
       "harvestBps": null,
-      "vpin": 0.8159,
+      "vpin": 0.801,
       "fillCount": 0,
       "netPnl": 0,
       "captureReason": "VPIN_HALT"
     }
   ],
   "intersection": {
-    "liquid": 248,
-    "hGe": 11,
-    "band": 137,
+    "liquid": 237,
+    "hGe": 8,
+    "band": 143,
     "both": 0
   },
   "formula": "H=spread*0.35-4bps; width is a toxicity prior. Kalman+VPIN+GLFT. not a GO."
