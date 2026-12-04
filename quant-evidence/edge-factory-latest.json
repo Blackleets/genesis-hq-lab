@@ -6,7 +6,7 @@
   "liveOrders": false,
   "executionAuthority": false,
   "capitalEligible": false,
-  "completedAt": "2026-12-02T22:03:42.249Z",
+  "completedAt": "2026-12-04T01:29:42.920Z",
   "methodology": {
     "barsPerMarket": 8000,
     "symbols": [
@@ -43,10 +43,10 @@
     "classification": "train+validation consistency required for INTERESTING",
     "researchPoolLimit": 120
   },
-  "tested": 1426,
-  "killed": 302,
-  "interesting": 83,
-  "regimeDivergence": 340,
+  "tested": 1318,
+  "killed": 410,
+  "interesting": 82,
+  "regimeDivergence": 342,
   "paperCandidates": 8,
   "researchPoolSize": 120,
   "verdict": "PAPER_CANDIDATE_FOUND",
@@ -129,11 +129,56 @@
         "maxDrawdownPct": 8.06
       },
       "holdout": {
-        "trades": 21,
-        "expectancyBps": 72.92,
-        "profitFactor": 2.077,
-        "tStat": 1.311,
+        "trades": 22,
+        "expectancyBps": 85.15,
+        "profitFactor": 2.318,
+        "tStat": 1.565,
         "maxDrawdownPct": 6.19
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
+      "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p20:ta1.5:sa0.75:tb8",
+      "status": "PAPER_CANDIDATE",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "BNBUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 86,
+        "expectancyBps": 10.8,
+        "profitFactor": 1.124,
+        "tStat": 0.455,
+        "maxDrawdownPct": 27.67
+      },
+      "validation": {
+        "trades": 36,
+        "expectancyBps": 33.96,
+        "profitFactor": 1.441,
+        "tStat": 0.959,
+        "maxDrawdownPct": 8.34
+      },
+      "holdout": {
+        "trades": 22,
+        "expectancyBps": 58.57,
+        "profitFactor": 1.97,
+        "tStat": 1.352,
+        "maxDrawdownPct": 5.26
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -179,51 +224,6 @@
         "profitFactor": 1.58,
         "tStat": 0.909,
         "maxDrawdownPct": 6.55
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "failed_breakout:AVAXUSDT:4h:ALL",
-      "variantKey": "failed_breakout:AVAXUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
-      "status": "PAPER_CANDIDATE",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "failed_breakout",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ALL"
-      },
-      "train": {
-        "trades": 62,
-        "expectancyBps": 22.91,
-        "profitFactor": 1.133,
-        "tStat": 0.422,
-        "maxDrawdownPct": 32.07
-      },
-      "validation": {
-        "trades": 27,
-        "expectancyBps": 37.05,
-        "profitFactor": 1.294,
-        "tStat": 0.58,
-        "maxDrawdownPct": 11.16
-      },
-      "holdout": {
-        "trades": 15,
-        "expectancyBps": 56.23,
-        "profitFactor": 1.554,
-        "tStat": 0.778,
-        "maxDrawdownPct": 10.05
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -323,51 +323,6 @@
     },
     {
       "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
-      "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p20:ta1.5:sa0.75:tb8",
-      "status": "PAPER_CANDIDATE",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BNBUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 86,
-        "expectancyBps": 10.8,
-        "profitFactor": 1.124,
-        "tStat": 0.455,
-        "maxDrawdownPct": 27.67
-      },
-      "validation": {
-        "trades": 36,
-        "expectancyBps": 33.96,
-        "profitFactor": 1.441,
-        "tStat": 0.959,
-        "maxDrawdownPct": 8.34
-      },
-      "holdout": {
-        "trades": 21,
-        "expectancyBps": 49.26,
-        "profitFactor": 1.779,
-        "tStat": 1.11,
-        "maxDrawdownPct": 5.26
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
       "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p12:ta1.5:sa0.75:tb8",
       "status": "PAPER_CANDIDATE",
       "failureStreak": 0,
@@ -399,11 +354,56 @@
         "maxDrawdownPct": 8.34
       },
       "holdout": {
-        "trades": 25,
-        "expectancyBps": 34.43,
-        "profitFactor": 1.523,
-        "tStat": 0.887,
+        "trades": 26,
+        "expectancyBps": 42.88,
+        "profitFactor": 1.677,
+        "tStat": 1.121,
         "maxDrawdownPct": 5.26
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
+      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p34:ta2:sa0.75:tb8",
+      "status": "PAPER_CANDIDATE",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 27,
+        "expectancyBps": 12.29,
+        "profitFactor": 1.251,
+        "tStat": 0.525,
+        "maxDrawdownPct": 3.58
+      },
+      "validation": {
+        "trades": 10,
+        "expectancyBps": 45.21,
+        "profitFactor": 2.075,
+        "tStat": 1,
+        "maxDrawdownPct": 2.15
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": 28.3,
+        "profitFactor": 2.07,
+        "tStat": 0.834,
+        "maxDrawdownPct": 2.25
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -520,17 +520,17 @@
         "session": "LONDON"
       },
       "train": {
-        "trades": 54,
-        "expectancyBps": 5.57,
-        "profitFactor": 1.037,
-        "tStat": 0.101,
+        "trades": 55,
+        "expectancyBps": 2.09,
+        "profitFactor": 1.014,
+        "tStat": 0.038,
         "maxDrawdownPct": 38.02
       },
       "validation": {
-        "trades": 16,
-        "expectancyBps": 53.68,
-        "profitFactor": 1.489,
-        "tStat": 0.645,
+        "trades": 15,
+        "expectancyBps": 69.65,
+        "profitFactor": 1.666,
+        "tStat": 0.797,
         "maxDrawdownPct": 7.27
       },
       "holdout": {
@@ -671,11 +671,56 @@
         "maxDrawdownPct": 8.06
       },
       "holdout": {
-        "trades": 21,
-        "expectancyBps": 72.92,
-        "profitFactor": 2.077,
-        "tStat": 1.311,
+        "trades": 22,
+        "expectancyBps": 85.15,
+        "profitFactor": 2.318,
+        "tStat": 1.565,
         "maxDrawdownPct": 6.19
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
+      "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p20:ta1.5:sa0.75:tb8",
+      "status": "PAPER_CANDIDATE",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "BNBUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 86,
+        "expectancyBps": 10.8,
+        "profitFactor": 1.124,
+        "tStat": 0.455,
+        "maxDrawdownPct": 27.67
+      },
+      "validation": {
+        "trades": 36,
+        "expectancyBps": 33.96,
+        "profitFactor": 1.441,
+        "tStat": 0.959,
+        "maxDrawdownPct": 8.34
+      },
+      "holdout": {
+        "trades": 22,
+        "expectancyBps": 58.57,
+        "profitFactor": 1.97,
+        "tStat": 1.352,
+        "maxDrawdownPct": 5.26
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -721,51 +766,6 @@
         "profitFactor": 1.58,
         "tStat": 0.909,
         "maxDrawdownPct": 6.55
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "failed_breakout:AVAXUSDT:4h:ALL",
-      "variantKey": "failed_breakout:AVAXUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
-      "status": "PAPER_CANDIDATE",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "failed_breakout",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ALL"
-      },
-      "train": {
-        "trades": 62,
-        "expectancyBps": 22.91,
-        "profitFactor": 1.133,
-        "tStat": 0.422,
-        "maxDrawdownPct": 32.07
-      },
-      "validation": {
-        "trades": 27,
-        "expectancyBps": 37.05,
-        "profitFactor": 1.294,
-        "tStat": 0.58,
-        "maxDrawdownPct": 11.16
-      },
-      "holdout": {
-        "trades": 15,
-        "expectancyBps": 56.23,
-        "profitFactor": 1.554,
-        "tStat": 0.778,
-        "maxDrawdownPct": 10.05
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -865,51 +865,6 @@
     },
     {
       "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
-      "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p20:ta1.5:sa0.75:tb8",
-      "status": "PAPER_CANDIDATE",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BNBUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 86,
-        "expectancyBps": 10.8,
-        "profitFactor": 1.124,
-        "tStat": 0.455,
-        "maxDrawdownPct": 27.67
-      },
-      "validation": {
-        "trades": 36,
-        "expectancyBps": 33.96,
-        "profitFactor": 1.441,
-        "tStat": 0.959,
-        "maxDrawdownPct": 8.34
-      },
-      "holdout": {
-        "trades": 21,
-        "expectancyBps": 49.26,
-        "profitFactor": 1.779,
-        "tStat": 1.11,
-        "maxDrawdownPct": 5.26
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
       "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p12:ta1.5:sa0.75:tb8",
       "status": "PAPER_CANDIDATE",
       "failureStreak": 0,
@@ -941,11 +896,56 @@
         "maxDrawdownPct": 8.34
       },
       "holdout": {
-        "trades": 25,
-        "expectancyBps": 34.43,
-        "profitFactor": 1.523,
-        "tStat": 0.887,
+        "trades": 26,
+        "expectancyBps": 42.88,
+        "profitFactor": 1.677,
+        "tStat": 1.121,
         "maxDrawdownPct": 5.26
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
+      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p34:ta2:sa0.75:tb8",
+      "status": "PAPER_CANDIDATE",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 27,
+        "expectancyBps": 12.29,
+        "profitFactor": 1.251,
+        "tStat": 0.525,
+        "maxDrawdownPct": 3.58
+      },
+      "validation": {
+        "trades": 10,
+        "expectancyBps": 45.21,
+        "profitFactor": 2.075,
+        "tStat": 1,
+        "maxDrawdownPct": 2.15
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": 28.3,
+        "profitFactor": 2.07,
+        "tStat": 0.834,
+        "maxDrawdownPct": 2.25
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -1062,17 +1062,17 @@
         "session": "LONDON"
       },
       "train": {
-        "trades": 54,
-        "expectancyBps": 5.57,
-        "profitFactor": 1.037,
-        "tStat": 0.101,
+        "trades": 55,
+        "expectancyBps": 2.09,
+        "profitFactor": 1.014,
+        "tStat": 0.038,
         "maxDrawdownPct": 38.02
       },
       "validation": {
-        "trades": 16,
-        "expectancyBps": 53.68,
-        "profitFactor": 1.489,
-        "tStat": 0.645,
+        "trades": 15,
+        "expectancyBps": 69.65,
+        "profitFactor": 1.666,
+        "tStat": 0.797,
         "maxDrawdownPct": 7.27
       },
       "holdout": {
@@ -1131,6 +1131,51 @@
         "positiveFolds": 1,
         "requiredPositiveFolds": 3,
         "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "failed_breakout:AVAXUSDT:4h:ALL",
+      "variantKey": "failed_breakout:AVAXUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "failed_breakout",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ALL"
+      },
+      "train": {
+        "trades": 62,
+        "expectancyBps": 22.91,
+        "profitFactor": 1.133,
+        "tStat": 0.422,
+        "maxDrawdownPct": 32.07
+      },
+      "validation": {
+        "trades": 27,
+        "expectancyBps": 37.05,
+        "profitFactor": 1.294,
+        "tStat": 0.58,
+        "maxDrawdownPct": 11.16
+      },
+      "holdout": {
+        "trades": 16,
+        "expectancyBps": 39.26,
+        "profitFactor": 1.361,
+        "tStat": 0.563,
+        "maxDrawdownPct": 10.05
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
       }
     },
     {
@@ -1197,18 +1242,18 @@
         "session": "ASIA"
       },
       "train": {
-        "trades": 47,
-        "expectancyBps": 8.94,
-        "profitFactor": 1.213,
-        "tStat": 0.532,
+        "trades": 48,
+        "expectancyBps": 6.92,
+        "profitFactor": 1.161,
+        "tStat": 0.418,
         "maxDrawdownPct": 4.32
       },
       "validation": {
-        "trades": 13,
-        "expectancyBps": 2.96,
-        "profitFactor": 1.068,
-        "tStat": 0.107,
-        "maxDrawdownPct": 3.1
+        "trades": 12,
+        "expectancyBps": 10.53,
+        "profitFactor": 1.263,
+        "tStat": 0.366,
+        "maxDrawdownPct": 2.22
       },
       "holdout": {
         "trades": 13,
@@ -1218,9 +1263,9 @@
         "maxDrawdownPct": 1.84
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
@@ -1242,18 +1287,18 @@
         "session": "ASIA"
       },
       "train": {
-        "trades": 47,
-        "expectancyBps": 8.94,
-        "profitFactor": 1.213,
-        "tStat": 0.532,
+        "trades": 48,
+        "expectancyBps": 6.92,
+        "profitFactor": 1.161,
+        "tStat": 0.418,
         "maxDrawdownPct": 4.32
       },
       "validation": {
-        "trades": 13,
-        "expectancyBps": 2.96,
-        "profitFactor": 1.068,
-        "tStat": 0.107,
-        "maxDrawdownPct": 3.1
+        "trades": 12,
+        "expectancyBps": 10.53,
+        "profitFactor": 1.263,
+        "tStat": 0.366,
+        "maxDrawdownPct": 2.22
       },
       "holdout": {
         "trades": 13,
@@ -1263,49 +1308,94 @@
         "maxDrawdownPct": 1.84
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
-      "hypothesisKey": "opening_range_breakout:XRPUSDT:4h:LONDON",
-      "variantKey": "opening_range_breakout:XRPUSDT:4h:LONDON:p12:ta2:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:AVAXUSDT:30m:LONDON",
+      "variantKey": "opening_range_breakout:AVAXUSDT:30m:LONDON:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "XRPUSDT",
-        "tf": "4h"
+        "pair": "AVAXUSDT",
+        "tf": "30m"
       },
       "candidate": {
         "family": "opening_range_breakout",
-        "period": 12,
+        "period": 20,
         "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "LONDON"
       },
       "train": {
-        "trades": 63,
-        "expectancyBps": 1.78,
-        "profitFactor": 1.012,
-        "tStat": 0.036,
-        "maxDrawdownPct": 40.97
+        "trades": 32,
+        "expectancyBps": 12.03,
+        "profitFactor": 1.3,
+        "tStat": 0.586,
+        "maxDrawdownPct": 5.29
       },
       "validation": {
-        "trades": 22,
-        "expectancyBps": 43.36,
-        "profitFactor": 1.387,
-        "tStat": 0.637,
-        "maxDrawdownPct": 13.02
+        "trades": 7,
+        "expectancyBps": 60.82,
+        "profitFactor": 2.621,
+        "tStat": 0.956,
+        "maxDrawdownPct": 1.47
       },
       "holdout": {
-        "trades": 19,
-        "expectancyBps": 25.38,
-        "profitFactor": 1.26,
-        "tStat": 0.397,
-        "maxDrawdownPct": 6.42
+        "trades": 14,
+        "expectancyBps": 25.61,
+        "profitFactor": 1.623,
+        "tStat": 0.744,
+        "maxDrawdownPct": 2.75
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
+      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p34:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 27,
+        "expectancyBps": 1.43,
+        "profitFactor": 1.031,
+        "tStat": 0.073,
+        "maxDrawdownPct": 3.37
+      },
+      "validation": {
+        "trades": 10,
+        "expectancyBps": 8.56,
+        "profitFactor": 1.183,
+        "tStat": 0.236,
+        "maxDrawdownPct": 2.58
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": 23.24,
+        "profitFactor": 1.879,
+        "tStat": 0.812,
+        "maxDrawdownPct": 1.85
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -1495,141 +1585,6 @@
     },
     {
       "hypothesisKey": "opening_range_breakout:AVAXUSDT:30m:LONDON",
-      "variantKey": "opening_range_breakout:AVAXUSDT:30m:LONDON:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "30m"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON"
-      },
-      "train": {
-        "trades": 31,
-        "expectancyBps": 16.24,
-        "profitFactor": 1.433,
-        "tStat": 0.783,
-        "maxDrawdownPct": 5.29
-      },
-      "validation": {
-        "trades": 8,
-        "expectancyBps": 38.41,
-        "profitFactor": 1.806,
-        "tStat": 0.646,
-        "maxDrawdownPct": 1.47
-      },
-      "holdout": {
-        "trades": 12,
-        "expectancyBps": 12.85,
-        "profitFactor": 1.322,
-        "tStat": 0.421,
-        "maxDrawdownPct": 2.72
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
-      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p34:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "LINKUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 34,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 27,
-        "expectancyBps": 12.29,
-        "profitFactor": 1.251,
-        "tStat": 0.525,
-        "maxDrawdownPct": 3.58
-      },
-      "validation": {
-        "trades": 10,
-        "expectancyBps": 45.21,
-        "profitFactor": 2.075,
-        "tStat": 1,
-        "maxDrawdownPct": 2.15
-      },
-      "holdout": {
-        "trades": 8,
-        "expectancyBps": 10.96,
-        "profitFactor": 1.368,
-        "tStat": 0.331,
-        "maxDrawdownPct": 2.25
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
-      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p34:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "LINKUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 34,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 27,
-        "expectancyBps": 1.43,
-        "profitFactor": 1.031,
-        "tStat": 0.073,
-        "maxDrawdownPct": 3.37
-      },
-      "validation": {
-        "trades": 10,
-        "expectancyBps": 8.56,
-        "profitFactor": 1.183,
-        "tStat": 0.236,
-        "maxDrawdownPct": 2.58
-      },
-      "holdout": {
-        "trades": 8,
-        "expectancyBps": 10.79,
-        "profitFactor": 1.363,
-        "tStat": 0.369,
-        "maxDrawdownPct": 1.85
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:AVAXUSDT:30m:LONDON",
       "variantKey": "opening_range_breakout:AVAXUSDT:30m:LONDON:p12:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
@@ -1647,25 +1602,205 @@
         "session": "LONDON"
       },
       "train": {
-        "trades": 38,
-        "expectancyBps": 16.79,
-        "profitFactor": 1.464,
-        "tStat": 0.902,
+        "trades": 39,
+        "expectancyBps": 13.32,
+        "profitFactor": 1.348,
+        "tStat": 0.721,
         "maxDrawdownPct": 7.42
       },
       "validation": {
-        "trades": 15,
-        "expectancyBps": 34.66,
-        "profitFactor": 1.868,
-        "tStat": 0.962,
+        "trades": 14,
+        "expectancyBps": 45.6,
+        "profitFactor": 2.328,
+        "tStat": 1.236,
         "maxDrawdownPct": 2.94
       },
       "holdout": {
-        "trades": 13,
-        "expectancyBps": 7.67,
-        "profitFactor": 1.187,
-        "tStat": 0.269,
-        "maxDrawdownPct": 2.72
+        "trades": 15,
+        "expectancyBps": 20.27,
+        "profitFactor": 1.483,
+        "tStat": 0.624,
+        "maxDrawdownPct": 3.29
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
+      "variantKey": "opening_range_breakout:BTCUSDT:1h:LONDON:p12:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "BTCUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 62,
+        "expectancyBps": 2.52,
+        "profitFactor": 1.069,
+        "tStat": 0.236,
+        "maxDrawdownPct": 4.17
+      },
+      "validation": {
+        "trades": 21,
+        "expectancyBps": 7.59,
+        "profitFactor": 1.25,
+        "tStat": 0.435,
+        "maxDrawdownPct": 3.27
+      },
+      "holdout": {
+        "trades": 20,
+        "expectancyBps": 16.49,
+        "profitFactor": 1.467,
+        "tStat": 0.625,
+        "maxDrawdownPct": 2.81
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
+      "variantKey": "opening_range_breakout:BTCUSDT:1h:LONDON:p20:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "BTCUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 51,
+        "expectancyBps": 11.62,
+        "profitFactor": 1.35,
+        "tStat": 0.964,
+        "maxDrawdownPct": 3.94
+      },
+      "validation": {
+        "trades": 18,
+        "expectancyBps": 6.65,
+        "profitFactor": 1.227,
+        "tStat": 0.356,
+        "maxDrawdownPct": 2.17
+      },
+      "holdout": {
+        "trades": 18,
+        "expectancyBps": 15.57,
+        "profitFactor": 1.412,
+        "tStat": 0.535,
+        "maxDrawdownPct": 4.12
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:XRPUSDT:4h:ASIA",
+      "variantKey": "volatility_squeeze:XRPUSDT:4h:ASIA:p20:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "XRPUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 55,
+        "expectancyBps": 17.25,
+        "profitFactor": 1.193,
+        "tStat": 0.529,
+        "maxDrawdownPct": 10.57
+      },
+      "validation": {
+        "trades": 17,
+        "expectancyBps": 37.06,
+        "profitFactor": 1.419,
+        "tStat": 0.643,
+        "maxDrawdownPct": 6.4
+      },
+      "holdout": {
+        "trades": 23,
+        "expectancyBps": 14.96,
+        "profitFactor": 1.182,
+        "tStat": 0.352,
+        "maxDrawdownPct": 5.4
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
+      "variantKey": "opening_range_breakout:BTCUSDT:1h:LONDON:p20:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "BTCUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 52,
+        "expectancyBps": 2.73,
+        "profitFactor": 1.082,
+        "tStat": 0.266,
+        "maxDrawdownPct": 4.29
+      },
+      "validation": {
+        "trades": 18,
+        "expectancyBps": 12.59,
+        "profitFactor": 1.519,
+        "tStat": 0.77,
+        "maxDrawdownPct": 1.66
+      },
+      "holdout": {
+        "trades": 18,
+        "expectancyBps": 11.91,
+        "profitFactor": 1.353,
+        "tStat": 0.508,
+        "maxDrawdownPct": 3.42
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -1764,6 +1899,51 @@
       }
     },
     {
+      "hypothesisKey": "opening_range_breakout:AVAXUSDT:30m:LONDON",
+      "variantKey": "opening_range_breakout:AVAXUSDT:30m:LONDON:p12:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 40,
+        "expectancyBps": 2.5,
+        "profitFactor": 1.065,
+        "tStat": 0.168,
+        "maxDrawdownPct": 6.58
+      },
+      "validation": {
+        "trades": 15,
+        "expectancyBps": 49.68,
+        "profitFactor": 2.846,
+        "tStat": 1.662,
+        "maxDrawdownPct": 1.47
+      },
+      "holdout": {
+        "trades": 18,
+        "expectancyBps": 4.66,
+        "profitFactor": 1.111,
+        "tStat": 0.195,
+        "maxDrawdownPct": 4.28
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
       "hypothesisKey": "volatility_squeeze:LINKUSDT:30m:NY",
       "variantKey": "volatility_squeeze:LINKUSDT:30m:NY:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
@@ -1789,17 +1969,17 @@
         "maxDrawdownPct": 3.39
       },
       "validation": {
-        "trades": 12,
-        "expectancyBps": 17.09,
-        "profitFactor": 1.595,
-        "tStat": 0.706,
+        "trades": 14,
+        "expectancyBps": 15.09,
+        "profitFactor": 1.482,
+        "tStat": 0.656,
         "maxDrawdownPct": 1.65
       },
       "holdout": {
-        "trades": 16,
-        "expectancyBps": 2.1,
-        "profitFactor": 1.056,
-        "tStat": 0.098,
+        "trades": 14,
+        "expectancyBps": 1.96,
+        "profitFactor": 1.053,
+        "tStat": 0.087,
         "maxDrawdownPct": 3.73
       },
       "walkForward": {
@@ -1827,10 +2007,10 @@
         "session": "ASIA"
       },
       "train": {
-        "trades": 39,
-        "expectancyBps": 33.13,
-        "profitFactor": 1.316,
-        "tStat": 0.777,
+        "trades": 38,
+        "expectancyBps": 37.39,
+        "profitFactor": 1.359,
+        "tStat": 0.859,
         "maxDrawdownPct": 13.56
       },
       "validation": {
@@ -1854,138 +2034,48 @@
       }
     },
     {
-      "hypothesisKey": "volatility_squeeze:XRPUSDT:4h:ASIA",
-      "variantKey": "volatility_squeeze:XRPUSDT:4h:ASIA:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "XRPUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 55,
-        "expectancyBps": 17.25,
-        "profitFactor": 1.193,
-        "tStat": 0.529,
-        "maxDrawdownPct": 10.57
-      },
-      "validation": {
-        "trades": 17,
-        "expectancyBps": 37.06,
-        "profitFactor": 1.419,
-        "tStat": 0.643,
-        "maxDrawdownPct": 6.4
-      },
-      "holdout": {
-        "trades": 22,
-        "expectancyBps": 0.1,
-        "profitFactor": 1.001,
-        "tStat": 0.002,
-        "maxDrawdownPct": 5.4
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:AVAXUSDT:30m:NY",
-      "variantKey": "volatility_squeeze:AVAXUSDT:30m:NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:AVAXUSDT:15m:LONDON",
+      "variantKey": "opening_range_breakout:AVAXUSDT:15m:LONDON:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
         "pair": "AVAXUSDT",
-        "tf": "30m"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "NY"
-      },
-      "train": {
-        "trades": 28,
-        "expectancyBps": 2.86,
-        "profitFactor": 1.092,
-        "tStat": 0.186,
-        "maxDrawdownPct": 3.77
-      },
-      "validation": {
-        "trades": 13,
-        "expectancyBps": 16.01,
-        "profitFactor": 1.463,
-        "tStat": 0.597,
-        "maxDrawdownPct": 2.79
-      },
-      "holdout": {
-        "trades": 13,
-        "expectancyBps": -1.58,
-        "profitFactor": 0.963,
-        "tStat": -0.061,
-        "maxDrawdownPct": 2.97
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:AVAXUSDT:30m:LONDON",
-      "variantKey": "opening_range_breakout:AVAXUSDT:30m:LONDON:p12:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "30m"
+        "tf": "15m"
       },
       "candidate": {
         "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 1.5,
+        "period": 20,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "LONDON"
       },
       "train": {
-        "trades": 39,
-        "expectancyBps": 5.6,
-        "profitFactor": 1.155,
-        "tStat": 0.374,
-        "maxDrawdownPct": 6.58
+        "trades": 29,
+        "expectancyBps": 7.18,
+        "profitFactor": 1.21,
+        "tStat": 0.395,
+        "maxDrawdownPct": 6.03
       },
       "validation": {
-        "trades": 16,
-        "expectancyBps": 39.17,
-        "profitFactor": 2.2,
-        "tStat": 1.312,
-        "maxDrawdownPct": 1.47
+        "trades": 7,
+        "expectancyBps": 25.6,
+        "profitFactor": 1.932,
+        "tStat": 0.787,
+        "maxDrawdownPct": 1.35
       },
       "holdout": {
-        "trades": 16,
-        "expectancyBps": -2.68,
-        "profitFactor": 0.935,
-        "tStat": -0.122,
-        "maxDrawdownPct": 3.31
+        "trades": 15,
+        "expectancyBps": -0.62,
+        "profitFactor": 0.983,
+        "tStat": -0.027,
+        "maxDrawdownPct": 3.94
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
@@ -2007,10 +2097,10 @@
         "session": "ASIA"
       },
       "train": {
-        "trades": 59,
-        "expectancyBps": 63.17,
-        "profitFactor": 1.654,
-        "tStat": 1.723,
+        "trades": 58,
+        "expectancyBps": 66.48,
+        "profitFactor": 1.692,
+        "tStat": 1.79,
         "maxDrawdownPct": 12.96
       },
       "validation": {
@@ -2034,43 +2124,43 @@
       }
     },
     {
-      "hypothesisKey": "opening_range_breakout:AVAXUSDT:15m:LONDON",
-      "variantKey": "opening_range_breakout:AVAXUSDT:15m:LONDON:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:XRPUSDT:30m:ALL",
+      "variantKey": "failed_breakout:XRPUSDT:30m:ALL:p34:ta1.5:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "AVAXUSDT",
-        "tf": "15m"
+        "pair": "XRPUSDT",
+        "tf": "30m"
       },
       "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 2,
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1.5,
         "stopAtr": 0.75,
         "timeoutBars": 8,
-        "session": "LONDON"
+        "session": "ALL"
       },
       "train": {
-        "trades": 31,
-        "expectancyBps": 7.1,
-        "profitFactor": 1.214,
-        "tStat": 0.416,
-        "maxDrawdownPct": 6.03
+        "trades": 71,
+        "expectancyBps": 0.14,
+        "profitFactor": 1.004,
+        "tStat": 0.013,
+        "maxDrawdownPct": 5.05
       },
       "validation": {
-        "trades": 7,
-        "expectancyBps": 25.6,
-        "profitFactor": 1.932,
-        "tStat": 0.787,
-        "maxDrawdownPct": 1.35
+        "trades": 21,
+        "expectancyBps": 13.21,
+        "profitFactor": 1.411,
+        "tStat": 0.634,
+        "maxDrawdownPct": 2.95
       },
       "holdout": {
-        "trades": 12,
-        "expectancyBps": -4.74,
-        "profitFactor": 0.849,
-        "tStat": -0.262,
-        "maxDrawdownPct": 2.87
+        "trades": 26,
+        "expectancyBps": -5.97,
+        "profitFactor": 0.869,
+        "tStat": -0.3,
+        "maxDrawdownPct": 6.35
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -2142,10 +2232,10 @@
         "session": "LONDON"
       },
       "train": {
-        "trades": 33,
-        "expectancyBps": 9.04,
-        "profitFactor": 1.294,
-        "tStat": 0.619,
+        "trades": 31,
+        "expectancyBps": 9.69,
+        "profitFactor": 1.306,
+        "tStat": 0.626,
         "maxDrawdownPct": 5.85
       },
       "validation": {
@@ -2156,16 +2246,106 @@
         "maxDrawdownPct": 1.35
       },
       "holdout": {
-        "trades": 13,
-        "expectancyBps": -8.46,
-        "profitFactor": 0.743,
-        "tStat": -0.469,
-        "maxDrawdownPct": 3.4
+        "trades": 16,
+        "expectancyBps": -7.64,
+        "profitFactor": 0.8,
+        "tStat": -0.382,
+        "maxDrawdownPct": 4.93
       },
       "walkForward": {
         "positiveFolds": 2,
         "requiredPositiveFolds": 3,
         "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
+      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p20:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 39,
+        "expectancyBps": 14.68,
+        "profitFactor": 1.35,
+        "tStat": 0.829,
+        "maxDrawdownPct": 4.36
+      },
+      "validation": {
+        "trades": 14,
+        "expectancyBps": 24.17,
+        "profitFactor": 1.508,
+        "tStat": 0.674,
+        "maxDrawdownPct": 2.91
+      },
+      "holdout": {
+        "trades": 15,
+        "expectancyBps": -7.78,
+        "profitFactor": 0.828,
+        "tStat": -0.313,
+        "maxDrawdownPct": 4.95
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:AVAXUSDT:30m:NY",
+      "variantKey": "volatility_squeeze:AVAXUSDT:30m:NY:p20:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "train": {
+        "trades": 27,
+        "expectancyBps": 5.33,
+        "profitFactor": 1.178,
+        "tStat": 0.339,
+        "maxDrawdownPct": 3.52
+      },
+      "validation": {
+        "trades": 14,
+        "expectancyBps": 20.07,
+        "profitFactor": 1.626,
+        "tStat": 0.798,
+        "maxDrawdownPct": 2.79
+      },
+      "holdout": {
+        "trades": 12,
+        "expectancyBps": -7.79,
+        "profitFactor": 0.83,
+        "tStat": -0.287,
+        "maxDrawdownPct": 2.97
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
       }
     },
     {
@@ -2187,17 +2367,17 @@
         "session": "ALL"
       },
       "train": {
-        "trades": 129,
-        "expectancyBps": 2.23,
-        "profitFactor": 1.018,
-        "tStat": 0.092,
+        "trades": 130,
+        "expectancyBps": 5.02,
+        "profitFactor": 1.041,
+        "tStat": 0.207,
         "maxDrawdownPct": 23.12
       },
       "validation": {
-        "trades": 45,
-        "expectancyBps": 21.93,
-        "profitFactor": 1.222,
-        "tStat": 0.608,
+        "trades": 44,
+        "expectancyBps": 14.16,
+        "profitFactor": 1.14,
+        "tStat": 0.393,
         "maxDrawdownPct": 14.63
       },
       "holdout": {
@@ -2305,7 +2485,7 @@
     },
     {
       "hypothesisKey": "volatility_squeeze:AVAXUSDT:30m:NY",
-      "variantKey": "volatility_squeeze:AVAXUSDT:30m:NY:p20:ta1.5:sa0.75:tb8",
+      "variantKey": "volatility_squeeze:AVAXUSDT:30m:NY:p34:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
@@ -2315,32 +2495,32 @@
       },
       "candidate": {
         "family": "volatility_squeeze",
-        "period": 20,
-        "targetAtr": 1.5,
+        "period": 34,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "NY"
       },
       "train": {
-        "trades": 29,
-        "expectancyBps": 1.63,
-        "profitFactor": 1.054,
-        "tStat": 0.119,
-        "maxDrawdownPct": 3.37
+        "trades": 18,
+        "expectancyBps": 1.95,
+        "profitFactor": 1.057,
+        "tStat": 0.091,
+        "maxDrawdownPct": 3.8
       },
       "validation": {
-        "trades": 13,
-        "expectancyBps": 13.51,
-        "profitFactor": 1.449,
-        "tStat": 0.613,
-        "maxDrawdownPct": 2.79
+        "trades": 9,
+        "expectancyBps": 26.54,
+        "profitFactor": 1.898,
+        "tStat": 0.831,
+        "maxDrawdownPct": 2.07
       },
       "holdout": {
-        "trades": 13,
-        "expectancyBps": -11.35,
-        "profitFactor": 0.731,
-        "tStat": -0.522,
-        "maxDrawdownPct": 2.96
+        "trades": 9,
+        "expectancyBps": -11.33,
+        "profitFactor": 0.756,
+        "tStat": -0.367,
+        "maxDrawdownPct": 2.84
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -2349,53 +2529,8 @@
       }
     },
     {
-      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
-      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p20:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "XRPUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 55,
-        "expectancyBps": 6.67,
-        "profitFactor": 1.154,
-        "tStat": 0.481,
-        "maxDrawdownPct": 4.87
-      },
-      "validation": {
-        "trades": 20,
-        "expectancyBps": 22.45,
-        "profitFactor": 1.489,
-        "tStat": 0.64,
-        "maxDrawdownPct": 5.25
-      },
-      "holdout": {
-        "trades": 17,
-        "expectancyBps": -11.81,
-        "profitFactor": 0.811,
-        "tStat": -0.381,
-        "maxDrawdownPct": 4.8
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
       "hypothesisKey": "volatility_squeeze:LINKUSDT:30m:NY",
-      "variantKey": "volatility_squeeze:LINKUSDT:30m:NY:p20:ta1.5:sa0.75:tb8",
+      "variantKey": "volatility_squeeze:LINKUSDT:30m:NY:p34:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
@@ -2405,170 +2540,35 @@
       },
       "candidate": {
         "family": "volatility_squeeze",
-        "period": 20,
-        "targetAtr": 1.5,
+        "period": 34,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "NY"
       },
       "train": {
-        "trades": 27,
-        "expectancyBps": 19.55,
-        "profitFactor": 1.864,
-        "tStat": 1.413,
-        "maxDrawdownPct": 2.65
+        "trades": 24,
+        "expectancyBps": 1.15,
+        "profitFactor": 1.037,
+        "tStat": 0.078,
+        "maxDrawdownPct": 3.53
       },
       "validation": {
-        "trades": 13,
-        "expectancyBps": 5.95,
-        "profitFactor": 1.19,
-        "tStat": 0.27,
-        "maxDrawdownPct": 2.69
+        "trades": 11,
+        "expectancyBps": 10.57,
+        "profitFactor": 1.337,
+        "tStat": 0.414,
+        "maxDrawdownPct": 1.4
       },
       "holdout": {
-        "trades": 18,
-        "expectancyBps": -14.17,
-        "profitFactor": 0.655,
-        "tStat": -0.851,
-        "maxDrawdownPct": 4.62
+        "trades": 10,
+        "expectancyBps": -11.85,
+        "profitFactor": 0.716,
+        "tStat": -0.472,
+        "maxDrawdownPct": 3.65
       },
       "walkForward": {
         "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
-      "variantKey": "opening_range_breakout:BTCUSDT:1h:LONDON:p20:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BTCUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON"
-      },
-      "train": {
-        "trades": 54,
-        "expectancyBps": 0.72,
-        "profitFactor": 1.021,
-        "tStat": 0.072,
-        "maxDrawdownPct": 4.7
-      },
-      "validation": {
-        "trades": 17,
-        "expectancyBps": 16.17,
-        "profitFactor": 1.709,
-        "tStat": 0.957,
-        "maxDrawdownPct": 1.66
-      },
-      "holdout": {
-        "trades": 17,
-        "expectancyBps": -16.14,
-        "profitFactor": 0.581,
-        "tStat": -1.034,
-        "maxDrawdownPct": 3.9
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
-      "variantKey": "opening_range_breakout:BTCUSDT:1h:LONDON:p12:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BTCUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON"
-      },
-      "train": {
-        "trades": 64,
-        "expectancyBps": 0.83,
-        "profitFactor": 1.022,
-        "tStat": 0.08,
-        "maxDrawdownPct": 4.35
-      },
-      "validation": {
-        "trades": 20,
-        "expectancyBps": 10.39,
-        "profitFactor": 1.353,
-        "tStat": 0.574,
-        "maxDrawdownPct": 3.27
-      },
-      "holdout": {
-        "trades": 19,
-        "expectancyBps": -16.44,
-        "profitFactor": 0.586,
-        "tStat": -1.067,
-        "maxDrawdownPct": 3.18
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:SOLUSDT:4h:ASIA",
-      "variantKey": "volatility_squeeze:SOLUSDT:4h:ASIA:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "SOLUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 56,
-        "expectancyBps": 76.03,
-        "profitFactor": 1.743,
-        "tStat": 1.719,
-        "maxDrawdownPct": 14.7
-      },
-      "validation": {
-        "trades": 18,
-        "expectancyBps": 34.73,
-        "profitFactor": 1.345,
-        "tStat": 0.561,
-        "maxDrawdownPct": 8.94
-      },
-      "holdout": {
-        "trades": 19,
-        "expectancyBps": -16.46,
-        "profitFactor": 0.812,
-        "tStat": -0.385,
-        "maxDrawdownPct": 6.17
-      },
-      "walkForward": {
-        "positiveFolds": 4,
         "requiredPositiveFolds": 3,
         "pass": true
       }
@@ -2599,17 +2599,17 @@
         "maxDrawdownPct": 2.55
       },
       "validation": {
-        "trades": 8,
-        "expectancyBps": 8.13,
-        "profitFactor": 1.39,
-        "tStat": 0.39,
-        "maxDrawdownPct": 1.04
+        "trades": 9,
+        "expectancyBps": 2.38,
+        "profitFactor": 1.102,
+        "tStat": 0.124,
+        "maxDrawdownPct": 1.07
       },
       "holdout": {
-        "trades": 10,
-        "expectancyBps": -17.45,
-        "profitFactor": 0.657,
-        "tStat": -0.57,
+        "trades": 9,
+        "expectancyBps": -14.55,
+        "profitFactor": 0.719,
+        "tStat": -0.427,
         "maxDrawdownPct": 3.75
       },
       "walkForward": {
@@ -2644,23 +2644,158 @@
         "maxDrawdownPct": 2.48
       },
       "validation": {
-        "trades": 8,
-        "expectancyBps": 8.13,
-        "profitFactor": 1.39,
-        "tStat": 0.39,
-        "maxDrawdownPct": 1.04
+        "trades": 9,
+        "expectancyBps": 2.38,
+        "profitFactor": 1.102,
+        "tStat": 0.124,
+        "maxDrawdownPct": 1.07
       },
       "holdout": {
-        "trades": 10,
-        "expectancyBps": -17.45,
-        "profitFactor": 0.657,
-        "tStat": -0.57,
+        "trades": 9,
+        "expectancyBps": -14.55,
+        "profitFactor": 0.719,
+        "tStat": -0.427,
         "maxDrawdownPct": 3.75
       },
       "walkForward": {
         "positiveFolds": 3,
         "requiredPositiveFolds": 3,
         "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:LINKUSDT:30m:NY",
+      "variantKey": "volatility_squeeze:LINKUSDT:30m:NY:p20:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "train": {
+        "trades": 27,
+        "expectancyBps": 19.55,
+        "profitFactor": 1.864,
+        "tStat": 1.413,
+        "maxDrawdownPct": 2.65
+      },
+      "validation": {
+        "trades": 15,
+        "expectancyBps": 3.76,
+        "profitFactor": 1.112,
+        "tStat": 0.181,
+        "maxDrawdownPct": 2.86
+      },
+      "holdout": {
+        "trades": 16,
+        "expectancyBps": -14.63,
+        "profitFactor": 0.638,
+        "tStat": -0.85,
+        "maxDrawdownPct": 4.62
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:SOLUSDT:4h:ASIA",
+      "variantKey": "volatility_squeeze:SOLUSDT:4h:ASIA:p20:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "SOLUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 55,
+        "expectancyBps": 79.76,
+        "profitFactor": 1.783,
+        "tStat": 1.777,
+        "maxDrawdownPct": 14.7
+      },
+      "validation": {
+        "trades": 18,
+        "expectancyBps": 34.73,
+        "profitFactor": 1.345,
+        "tStat": 0.561,
+        "maxDrawdownPct": 8.94
+      },
+      "holdout": {
+        "trades": 19,
+        "expectancyBps": -16.46,
+        "profitFactor": 0.812,
+        "tStat": -0.385,
+        "maxDrawdownPct": 6.17
+      },
+      "walkForward": {
+        "positiveFolds": 4,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:AVAXUSDT:30m:NY",
+      "variantKey": "volatility_squeeze:AVAXUSDT:30m:NY:p20:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "train": {
+        "trades": 28,
+        "expectancyBps": 3.97,
+        "profitFactor": 1.138,
+        "tStat": 0.284,
+        "maxDrawdownPct": 3.37
+      },
+      "validation": {
+        "trades": 14,
+        "expectancyBps": 16.29,
+        "profitFactor": 1.583,
+        "tStat": 0.79,
+        "maxDrawdownPct": 2.79
+      },
+      "holdout": {
+        "trades": 12,
+        "expectancyBps": -16.67,
+        "profitFactor": 0.636,
+        "tStat": -0.726,
+        "maxDrawdownPct": 2.96
+      },
+      "walkForward": {
+        "positiveFolds": 2,
+        "requiredPositiveFolds": 3,
+        "pass": false
       }
     },
     {
@@ -2703,54 +2838,9 @@
         "maxDrawdownPct": 15
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
-      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "XRPUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 52,
-        "expectancyBps": 9.11,
-        "profitFactor": 1.199,
-        "tStat": 0.569,
-        "maxDrawdownPct": 6.67
-      },
-      "validation": {
-        "trades": 18,
-        "expectancyBps": 45.85,
-        "profitFactor": 1.962,
-        "tStat": 0.939,
-        "maxDrawdownPct": 4.83
-      },
-      "holdout": {
-        "trades": 16,
-        "expectancyBps": -17.91,
-        "profitFactor": 0.7,
-        "tStat": -0.635,
-        "maxDrawdownPct": 5.22
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
@@ -2862,10 +2952,10 @@
         "session": "NY"
       },
       "train": {
-        "trades": 19,
-        "expectancyBps": 3.75,
-        "profitFactor": 1.113,
-        "tStat": 0.194,
+        "trades": 18,
+        "expectancyBps": 7.51,
+        "profitFactor": 1.239,
+        "tStat": 0.375,
         "maxDrawdownPct": 2.66
       },
       "validation": {
@@ -2883,229 +2973,49 @@
         "maxDrawdownPct": 3.2
       },
       "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:LINKUSDT:30m:NY",
-      "variantKey": "volatility_squeeze:LINKUSDT:30m:NY:p34:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "LINKUSDT",
-        "tf": "30m"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 34,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "NY"
-      },
-      "train": {
-        "trades": 24,
-        "expectancyBps": 1.15,
-        "profitFactor": 1.037,
-        "tStat": 0.078,
-        "maxDrawdownPct": 3.53
-      },
-      "validation": {
-        "trades": 10,
-        "expectancyBps": 20.97,
-        "profitFactor": 1.833,
-        "tStat": 0.812,
-        "maxDrawdownPct": 1.4
-      },
-      "holdout": {
-        "trades": 11,
-        "expectancyBps": -19.27,
-        "profitFactor": 0.585,
-        "tStat": -0.807,
-        "maxDrawdownPct": 3.65
-      },
-      "walkForward": {
         "positiveFolds": 3,
         "requiredPositiveFolds": 3,
         "pass": true
       }
     },
     {
-      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
-      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
+      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p20:ta1.5:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON_NY"
-      },
-      "train": {
-        "trades": 31,
-        "expectancyBps": 59.2,
-        "profitFactor": 1.417,
-        "tStat": 0.808,
-        "maxDrawdownPct": 9.74
-      },
-      "validation": {
-        "trades": 14,
-        "expectancyBps": 65.91,
-        "profitFactor": 1.51,
-        "tStat": 0.686,
-        "maxDrawdownPct": 9.77
-      },
-      "holdout": {
-        "trades": 10,
-        "expectancyBps": -19.57,
-        "profitFactor": 0.841,
-        "tStat": -0.242,
-        "maxDrawdownPct": 8.58
-      },
-      "walkForward": {
-        "positiveFolds": 4,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
-      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p55:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 55,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON_NY"
-      },
-      "train": {
-        "trades": 31,
-        "expectancyBps": 59.2,
-        "profitFactor": 1.417,
-        "tStat": 0.808,
-        "maxDrawdownPct": 9.74
-      },
-      "validation": {
-        "trades": 14,
-        "expectancyBps": 65.91,
-        "profitFactor": 1.51,
-        "tStat": 0.686,
-        "maxDrawdownPct": 9.77
-      },
-      "holdout": {
-        "trades": 10,
-        "expectancyBps": -19.57,
-        "profitFactor": 0.841,
-        "tStat": -0.242,
-        "maxDrawdownPct": 8.58
-      },
-      "walkForward": {
-        "positiveFolds": 4,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:LINKUSDT:1h:ASIA",
-      "variantKey": "volatility_squeeze:LINKUSDT:1h:ASIA:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "LINKUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 20,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 39,
-        "expectancyBps": 14.68,
-        "profitFactor": 1.35,
-        "tStat": 0.829,
-        "maxDrawdownPct": 4.36
-      },
-      "validation": {
-        "trades": 14,
-        "expectancyBps": 24.17,
-        "profitFactor": 1.508,
-        "tStat": 0.674,
-        "maxDrawdownPct": 2.91
-      },
-      "holdout": {
-        "trades": 14,
-        "expectancyBps": -20.26,
-        "profitFactor": 0.581,
-        "tStat": -0.877,
-        "maxDrawdownPct": 4.95
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
-      "variantKey": "opening_range_breakout:BTCUSDT:1h:LONDON:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BTCUSDT",
+        "pair": "XRPUSDT",
         "tf": "1h"
       },
       "candidate": {
         "family": "opening_range_breakout",
         "period": 20,
-        "targetAtr": 2,
+        "targetAtr": 1.5,
         "stopAtr": 0.75,
         "timeoutBars": 8,
-        "session": "LONDON"
+        "session": "ASIA"
       },
       "train": {
-        "trades": 53,
-        "expectancyBps": 9.24,
-        "profitFactor": 1.272,
-        "tStat": 0.788,
-        "maxDrawdownPct": 4.12
+        "trades": 55,
+        "expectancyBps": 6.67,
+        "profitFactor": 1.154,
+        "tStat": 0.481,
+        "maxDrawdownPct": 4.87
       },
       "validation": {
-        "trades": 17,
-        "expectancyBps": 9.88,
-        "profitFactor": 1.351,
-        "tStat": 0.507,
-        "maxDrawdownPct": 2.17
+        "trades": 22,
+        "expectancyBps": 22.52,
+        "profitFactor": 1.486,
+        "tStat": 0.685,
+        "maxDrawdownPct": 5.25
       },
       "holdout": {
-        "trades": 17,
-        "expectancyBps": -21.28,
-        "profitFactor": 0.503,
-        "tStat": -1.306,
-        "maxDrawdownPct": 4.12
+        "trades": 16,
+        "expectancyBps": -20.46,
+        "profitFactor": 0.685,
+        "tStat": -0.659,
+        "maxDrawdownPct": 5.39
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -3204,149 +3114,14 @@
       }
     },
     {
-      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
-      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p20:ta1.5:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
+      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON_NY"
-      },
-      "train": {
-        "trades": 31,
-        "expectancyBps": 79.49,
-        "profitFactor": 1.648,
-        "tStat": 1.181,
-        "maxDrawdownPct": 6.6
-      },
-      "validation": {
-        "trades": 14,
-        "expectancyBps": 75.19,
-        "profitFactor": 1.623,
-        "tStat": 0.843,
-        "maxDrawdownPct": 9.77
-      },
-      "holdout": {
-        "trades": 10,
-        "expectancyBps": -25.11,
-        "profitFactor": 0.796,
-        "tStat": -0.318,
-        "maxDrawdownPct": 9.37
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
-      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p55:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 55,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON_NY"
-      },
-      "train": {
-        "trades": 31,
-        "expectancyBps": 79.49,
-        "profitFactor": 1.648,
-        "tStat": 1.181,
-        "maxDrawdownPct": 6.6
-      },
-      "validation": {
-        "trades": 14,
-        "expectancyBps": 75.19,
-        "profitFactor": 1.623,
-        "tStat": 0.843,
-        "maxDrawdownPct": 9.77
-      },
-      "holdout": {
-        "trades": 10,
-        "expectancyBps": -25.11,
-        "profitFactor": 0.796,
-        "tStat": -0.318,
-        "maxDrawdownPct": 9.37
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:NY",
-      "variantKey": "opening_range_breakout:BNBUSDT:4h:NY:p12:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BNBUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "NY"
-      },
-      "train": {
-        "trades": 65,
-        "expectancyBps": 22.87,
-        "profitFactor": 1.253,
-        "tStat": 0.715,
-        "maxDrawdownPct": 11.47
-      },
-      "validation": {
-        "trades": 32,
-        "expectancyBps": 7.24,
-        "profitFactor": 1.073,
-        "tStat": 0.153,
-        "maxDrawdownPct": 15.75
-      },
-      "holdout": {
-        "trades": 17,
-        "expectancyBps": -25.45,
-        "profitFactor": 0.691,
-        "tStat": -0.567,
-        "maxDrawdownPct": 5.62
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:NY",
-      "variantKey": "opening_range_breakout:BNBUSDT:4h:NY:p20:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "BNBUSDT",
-        "tf": "4h"
+        "pair": "XRPUSDT",
+        "tf": "1h"
       },
       "candidate": {
         "family": "opening_range_breakout",
@@ -3354,28 +3129,73 @@
         "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
-        "session": "NY"
+        "session": "ASIA"
       },
       "train": {
-        "trades": 56,
-        "expectancyBps": 43.09,
-        "profitFactor": 1.499,
-        "tStat": 1.197,
-        "maxDrawdownPct": 12.47
+        "trades": 52,
+        "expectancyBps": 9.11,
+        "profitFactor": 1.199,
+        "tStat": 0.569,
+        "maxDrawdownPct": 6.67
       },
       "validation": {
-        "trades": 29,
-        "expectancyBps": 9.77,
-        "profitFactor": 1.093,
-        "tStat": 0.187,
-        "maxDrawdownPct": 15.75
+        "trades": 20,
+        "expectancyBps": 46.21,
+        "profitFactor": 1.964,
+        "tStat": 1.023,
+        "maxDrawdownPct": 4.83
       },
       "holdout": {
-        "trades": 17,
-        "expectancyBps": -25.45,
-        "profitFactor": 0.691,
-        "tStat": -0.567,
-        "maxDrawdownPct": 5.62
+        "trades": 15,
+        "expectancyBps": -31.03,
+        "profitFactor": 0.501,
+        "tStat": -1.211,
+        "maxDrawdownPct": 5.83
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:SOLUSDT:4h:ASIA",
+      "variantKey": "volatility_squeeze:SOLUSDT:4h:ASIA:p34:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "SOLUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 36,
+        "expectancyBps": 66.25,
+        "profitFactor": 1.658,
+        "tStat": 1.299,
+        "maxDrawdownPct": 14.26
+      },
+      "validation": {
+        "trades": 8,
+        "expectancyBps": 88.73,
+        "profitFactor": 2.146,
+        "tStat": 0.931,
+        "maxDrawdownPct": 6.19
+      },
+      "holdout": {
+        "trades": 12,
+        "expectancyBps": -32.05,
+        "profitFactor": 0.671,
+        "tStat": -0.576,
+        "maxDrawdownPct": 6.16
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -3416,10 +3236,10 @@
         "maxDrawdownPct": 1.28
       },
       "holdout": {
-        "trades": 6,
-        "expectancyBps": -25.92,
-        "profitFactor": 0.509,
-        "tStat": -0.763,
+        "trades": 7,
+        "expectancyBps": -32.14,
+        "profitFactor": 0.417,
+        "tStat": -1.095,
         "maxDrawdownPct": 2.27
       },
       "walkForward": {
@@ -3429,43 +3249,43 @@
       }
     },
     {
-      "hypothesisKey": "volatility_squeeze:LINKUSDT:30m:NY",
-      "variantKey": "volatility_squeeze:LINKUSDT:30m:NY:p34:ta1.5:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:NY",
+      "variantKey": "opening_range_breakout:BNBUSDT:4h:NY:p12:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "LINKUSDT",
-        "tf": "30m"
+        "pair": "BNBUSDT",
+        "tf": "4h"
       },
       "candidate": {
-        "family": "volatility_squeeze",
-        "period": 34,
-        "targetAtr": 1.5,
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "NY"
       },
       "train": {
-        "trades": 24,
-        "expectancyBps": 15.19,
-        "profitFactor": 1.634,
-        "tStat": 1.04,
-        "maxDrawdownPct": 2.99
+        "trades": 65,
+        "expectancyBps": 22.87,
+        "profitFactor": 1.253,
+        "tStat": 0.715,
+        "maxDrawdownPct": 11.47
       },
       "validation": {
-        "trades": 11,
-        "expectancyBps": 2.43,
-        "profitFactor": 1.085,
-        "tStat": 0.121,
-        "maxDrawdownPct": 2.25
+        "trades": 32,
+        "expectancyBps": 7.24,
+        "profitFactor": 1.073,
+        "tStat": 0.153,
+        "maxDrawdownPct": 15.75
       },
       "holdout": {
-        "trades": 12,
-        "expectancyBps": -28.28,
-        "profitFactor": 0.411,
-        "tStat": -1.471,
-        "maxDrawdownPct": 4.3
+        "trades": 18,
+        "expectancyBps": -35.57,
+        "profitFactor": 0.602,
+        "tStat": -0.817,
+        "maxDrawdownPct": 6.53
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -3474,133 +3294,43 @@
       }
     },
     {
-      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
-      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p12:ta1.5:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:NY",
+      "variantKey": "opening_range_breakout:BNBUSDT:4h:NY:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "XRPUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 63,
-        "expectancyBps": 7.49,
-        "profitFactor": 1.18,
-        "tStat": 0.584,
-        "maxDrawdownPct": 4.87
-      },
-      "validation": {
-        "trades": 22,
-        "expectancyBps": 10.17,
-        "profitFactor": 1.196,
-        "tStat": 0.306,
-        "maxDrawdownPct": 7.11
-      },
-      "holdout": {
-        "trades": 22,
-        "expectancyBps": -30.11,
-        "profitFactor": 0.565,
-        "tStat": -1.205,
-        "maxDrawdownPct": 8.29
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:AVAXUSDT:1h:ALL",
-      "variantKey": "volatility_squeeze:AVAXUSDT:1h:ALL:p34:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "volatility_squeeze",
-        "period": 34,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ALL"
-      },
-      "train": {
-        "trades": 93,
-        "expectancyBps": 6.52,
-        "profitFactor": 1.146,
-        "tStat": 0.551,
-        "maxDrawdownPct": 8.76
-      },
-      "validation": {
-        "trades": 26,
-        "expectancyBps": 7.48,
-        "profitFactor": 1.17,
-        "tStat": 0.337,
-        "maxDrawdownPct": 4.06
-      },
-      "holdout": {
-        "trades": 34,
-        "expectancyBps": -31.62,
-        "profitFactor": 0.473,
-        "tStat": -1.993,
-        "maxDrawdownPct": 13.06
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "volatility_squeeze:SOLUSDT:4h:ASIA",
-      "variantKey": "volatility_squeeze:SOLUSDT:4h:ASIA:p34:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "SOLUSDT",
+        "pair": "BNBUSDT",
         "tf": "4h"
       },
       "candidate": {
-        "family": "volatility_squeeze",
-        "period": 34,
+        "family": "opening_range_breakout",
+        "period": 20,
         "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
-        "session": "ASIA"
+        "session": "NY"
       },
       "train": {
-        "trades": 37,
-        "expectancyBps": 60.98,
-        "profitFactor": 1.601,
-        "tStat": 1.223,
-        "maxDrawdownPct": 14.26
+        "trades": 56,
+        "expectancyBps": 43.09,
+        "profitFactor": 1.499,
+        "tStat": 1.197,
+        "maxDrawdownPct": 12.47
       },
       "validation": {
-        "trades": 8,
-        "expectancyBps": 88.73,
-        "profitFactor": 2.146,
-        "tStat": 0.931,
-        "maxDrawdownPct": 6.19
+        "trades": 29,
+        "expectancyBps": 9.77,
+        "profitFactor": 1.093,
+        "tStat": 0.187,
+        "maxDrawdownPct": 15.75
       },
       "holdout": {
-        "trades": 12,
-        "expectancyBps": -32.05,
-        "profitFactor": 0.671,
-        "tStat": -0.576,
-        "maxDrawdownPct": 6.16
+        "trades": 18,
+        "expectancyBps": -35.57,
+        "profitFactor": 0.602,
+        "tStat": -0.817,
+        "maxDrawdownPct": 6.53
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -3609,43 +3339,43 @@
       }
     },
     {
-      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:ALL",
-      "variantKey": "trend_pullback:AVAXUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:ADAUSDT:4h:ALL",
+      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "AVAXUSDT",
+        "pair": "ADAUSDT",
         "tf": "4h"
       },
       "candidate": {
         "family": "trend_pullback",
         "period": 20,
-        "targetAtr": 1.5,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "ALL"
       },
       "train": {
-        "trades": 117,
-        "expectancyBps": 2.63,
-        "profitFactor": 1.017,
-        "tStat": 0.079,
-        "maxDrawdownPct": 42.43
+        "trades": 112,
+        "expectancyBps": 15.41,
+        "profitFactor": 1.117,
+        "tStat": 0.478,
+        "maxDrawdownPct": 38.02
       },
       "validation": {
-        "trades": 52,
-        "expectancyBps": 30.34,
-        "profitFactor": 1.253,
-        "tStat": 0.755,
-        "maxDrawdownPct": 20.18
+        "trades": 43,
+        "expectancyBps": 23.2,
+        "profitFactor": 1.175,
+        "tStat": 0.449,
+        "maxDrawdownPct": 20.32
       },
       "holdout": {
         "trades": 51,
-        "expectancyBps": -34.21,
-        "profitFactor": 0.71,
-        "tStat": -1.124,
-        "maxDrawdownPct": 35.42
+        "expectancyBps": -35.64,
+        "profitFactor": 0.712,
+        "tStat": -1.093,
+        "maxDrawdownPct": 33.47
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -3654,88 +3384,43 @@
       }
     },
     {
-      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:ALL",
-      "variantKey": "trend_pullback:AVAXUSDT:4h:ALL:p55:ta1.5:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:ADAUSDT:4h:ALL",
+      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p55:ta2:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
       "market": {
-        "pair": "AVAXUSDT",
+        "pair": "ADAUSDT",
         "tf": "4h"
       },
       "candidate": {
         "family": "trend_pullback",
         "period": 55,
-        "targetAtr": 1.5,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "ALL"
       },
       "train": {
-        "trades": 117,
-        "expectancyBps": 2.63,
-        "profitFactor": 1.017,
-        "tStat": 0.079,
-        "maxDrawdownPct": 42.43
+        "trades": 112,
+        "expectancyBps": 15.41,
+        "profitFactor": 1.117,
+        "tStat": 0.478,
+        "maxDrawdownPct": 38.02
       },
       "validation": {
-        "trades": 52,
-        "expectancyBps": 30.34,
-        "profitFactor": 1.253,
-        "tStat": 0.755,
-        "maxDrawdownPct": 20.18
+        "trades": 43,
+        "expectancyBps": 23.2,
+        "profitFactor": 1.175,
+        "tStat": 0.449,
+        "maxDrawdownPct": 20.32
       },
       "holdout": {
         "trades": 51,
-        "expectancyBps": -34.21,
-        "profitFactor": 0.71,
-        "tStat": -1.124,
-        "maxDrawdownPct": 35.42
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
-      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p12:ta2:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "XRPUSDT",
-        "tf": "1h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 60,
-        "expectancyBps": 11.82,
-        "profitFactor": 1.271,
-        "tStat": 0.79,
-        "maxDrawdownPct": 6.67
-      },
-      "validation": {
-        "trades": 20,
-        "expectancyBps": 30,
-        "profitFactor": 1.554,
-        "tStat": 0.66,
-        "maxDrawdownPct": 6.69
-      },
-      "holdout": {
-        "trades": 21,
-        "expectancyBps": -35.62,
-        "profitFactor": 0.472,
-        "tStat": -1.577,
-        "maxDrawdownPct": 9.67
+        "expectancyBps": -35.64,
+        "profitFactor": 0.712,
+        "tStat": -1.093,
+        "maxDrawdownPct": 33.47
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -3873,14 +3558,149 @@
         "maxDrawdownPct": 3.68
       },
       "walkForward": {
-        "positiveFolds": 4,
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:ALL",
+      "variantKey": "trend_pullback:AVAXUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ALL"
+      },
+      "train": {
+        "trades": 117,
+        "expectancyBps": 2.63,
+        "profitFactor": 1.017,
+        "tStat": 0.079,
+        "maxDrawdownPct": 42.43
+      },
+      "validation": {
+        "trades": 53,
+        "expectancyBps": 36.81,
+        "profitFactor": 1.313,
+        "tStat": 0.921,
+        "maxDrawdownPct": 20.18
+      },
+      "holdout": {
+        "trades": 50,
+        "expectancyBps": -36.8,
+        "profitFactor": 0.694,
+        "tStat": -1.197,
+        "maxDrawdownPct": 35.42
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:ALL",
+      "variantKey": "trend_pullback:AVAXUSDT:4h:ALL:p55:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 55,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ALL"
+      },
+      "train": {
+        "trades": 117,
+        "expectancyBps": 2.63,
+        "profitFactor": 1.017,
+        "tStat": 0.079,
+        "maxDrawdownPct": 42.43
+      },
+      "validation": {
+        "trades": 53,
+        "expectancyBps": 36.81,
+        "profitFactor": 1.313,
+        "tStat": 0.921,
+        "maxDrawdownPct": 20.18
+      },
+      "holdout": {
+        "trades": 50,
+        "expectancyBps": -36.8,
+        "profitFactor": 0.694,
+        "tStat": -1.197,
+        "maxDrawdownPct": 35.42
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
+      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p12:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "XRPUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 63,
+        "expectancyBps": 7.49,
+        "profitFactor": 1.18,
+        "tStat": 0.584,
+        "maxDrawdownPct": 4.87
+      },
+      "validation": {
+        "trades": 24,
+        "expectancyBps": 11.26,
+        "profitFactor": 1.217,
+        "tStat": 0.359,
+        "maxDrawdownPct": 7.11
+      },
+      "holdout": {
+        "trades": 21,
+        "expectancyBps": -37.56,
+        "profitFactor": 0.475,
+        "tStat": -1.53,
+        "maxDrawdownPct": 7.89
+      },
+      "walkForward": {
+        "positiveFolds": 3,
         "requiredPositiveFolds": 3,
         "pass": true
       }
     },
     {
       "hypothesisKey": "trend_pullback:ADAUSDT:4h:ALL",
-      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p20:ta2:sa0.75:tb8",
+      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
@@ -3891,41 +3711,41 @@
       "candidate": {
         "family": "trend_pullback",
         "period": 20,
-        "targetAtr": 2,
+        "targetAtr": 1.5,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "ALL"
       },
       "train": {
-        "trades": 112,
-        "expectancyBps": 15.41,
-        "profitFactor": 1.117,
-        "tStat": 0.478,
-        "maxDrawdownPct": 38.02
+        "trades": 115,
+        "expectancyBps": 2.6,
+        "profitFactor": 1.021,
+        "tStat": 0.096,
+        "maxDrawdownPct": 37.63
       },
       "validation": {
-        "trades": 42,
-        "expectancyBps": 28.51,
-        "profitFactor": 1.218,
-        "tStat": 0.542,
-        "maxDrawdownPct": 20.32
+        "trades": 44,
+        "expectancyBps": 25.93,
+        "profitFactor": 1.21,
+        "tStat": 0.568,
+        "maxDrawdownPct": 18.37
       },
       "holdout": {
         "trades": 52,
-        "expectancyBps": -38.8,
-        "profitFactor": 0.691,
-        "tStat": -1.207,
-        "maxDrawdownPct": 33.47
+        "expectancyBps": -38.49,
+        "profitFactor": 0.685,
+        "tStat": -1.26,
+        "maxDrawdownPct": 32.41
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
       "hypothesisKey": "trend_pullback:ADAUSDT:4h:ALL",
-      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p55:ta2:sa0.75:tb8",
+      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p55:ta1.5:sa0.75:tb8",
       "status": "INTERESTING",
       "failureStreak": 0,
       "failureReason": null,
@@ -3936,36 +3756,36 @@
       "candidate": {
         "family": "trend_pullback",
         "period": 55,
-        "targetAtr": 2,
+        "targetAtr": 1.5,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "ALL"
       },
       "train": {
-        "trades": 112,
-        "expectancyBps": 15.41,
-        "profitFactor": 1.117,
-        "tStat": 0.478,
-        "maxDrawdownPct": 38.02
+        "trades": 115,
+        "expectancyBps": 2.6,
+        "profitFactor": 1.021,
+        "tStat": 0.096,
+        "maxDrawdownPct": 37.63
       },
       "validation": {
-        "trades": 42,
-        "expectancyBps": 28.51,
-        "profitFactor": 1.218,
-        "tStat": 0.542,
-        "maxDrawdownPct": 20.32
+        "trades": 44,
+        "expectancyBps": 25.93,
+        "profitFactor": 1.21,
+        "tStat": 0.568,
+        "maxDrawdownPct": 18.37
       },
       "holdout": {
         "trades": 52,
-        "expectancyBps": -38.8,
-        "profitFactor": 0.691,
-        "tStat": -1.207,
-        "maxDrawdownPct": 33.47
+        "expectancyBps": -38.49,
+        "profitFactor": 0.685,
+        "tStat": -1.26,
+        "maxDrawdownPct": 32.41
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
@@ -3987,17 +3807,17 @@
         "session": "ALL"
       },
       "train": {
-        "trades": 122,
-        "expectancyBps": 1.48,
-        "profitFactor": 1.012,
-        "tStat": 0.054,
+        "trades": 123,
+        "expectancyBps": 4,
+        "profitFactor": 1.031,
+        "tStat": 0.145,
         "maxDrawdownPct": 24.19
       },
       "validation": {
-        "trades": 43,
-        "expectancyBps": 48.31,
-        "profitFactor": 1.475,
-        "tStat": 1.09,
+        "trades": 42,
+        "expectancyBps": 42.05,
+        "profitFactor": 1.404,
+        "tStat": 0.936,
         "maxDrawdownPct": 11.84
       },
       "holdout": {
@@ -4051,96 +3871,6 @@
         "profitFactor": 0.663,
         "tStat": -0.698,
         "maxDrawdownPct": 9.9
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "trend_pullback:ADAUSDT:4h:ALL",
-      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "ADAUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ALL"
-      },
-      "train": {
-        "trades": 115,
-        "expectancyBps": 2.6,
-        "profitFactor": 1.021,
-        "tStat": 0.096,
-        "maxDrawdownPct": 37.63
-      },
-      "validation": {
-        "trades": 43,
-        "expectancyBps": 31.18,
-        "profitFactor": 1.256,
-        "tStat": 0.672,
-        "maxDrawdownPct": 18.37
-      },
-      "holdout": {
-        "trades": 53,
-        "expectancyBps": -41.53,
-        "profitFactor": 0.664,
-        "tStat": -1.379,
-        "maxDrawdownPct": 32.41
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "trend_pullback:ADAUSDT:4h:ALL",
-      "variantKey": "trend_pullback:ADAUSDT:4h:ALL:p55:ta1.5:sa0.75:tb8",
-      "status": "INTERESTING",
-      "failureStreak": 0,
-      "failureReason": null,
-      "market": {
-        "pair": "ADAUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 55,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ALL"
-      },
-      "train": {
-        "trades": 115,
-        "expectancyBps": 2.6,
-        "profitFactor": 1.021,
-        "tStat": 0.096,
-        "maxDrawdownPct": 37.63
-      },
-      "validation": {
-        "trades": 43,
-        "expectancyBps": 31.18,
-        "profitFactor": 1.256,
-        "tStat": 0.672,
-        "maxDrawdownPct": 18.37
-      },
-      "holdout": {
-        "trades": 53,
-        "expectancyBps": -41.53,
-        "profitFactor": 0.664,
-        "tStat": -1.379,
-        "maxDrawdownPct": 32.41
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -4329,6 +4059,51 @@
       }
     },
     {
+      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:ASIA",
+      "variantKey": "opening_range_breakout:XRPUSDT:1h:ASIA:p12:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "XRPUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 60,
+        "expectancyBps": 11.82,
+        "profitFactor": 1.271,
+        "tStat": 0.79,
+        "maxDrawdownPct": 6.67
+      },
+      "validation": {
+        "trades": 22,
+        "expectancyBps": 31.78,
+        "profitFactor": 1.591,
+        "tStat": 0.749,
+        "maxDrawdownPct": 6.69
+      },
+      "holdout": {
+        "trades": 20,
+        "expectancyBps": -46.35,
+        "profitFactor": 0.335,
+        "tStat": -2.302,
+        "maxDrawdownPct": 9.27
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
       "hypothesisKey": "volatility_squeeze:SOLUSDT:4h:NY",
       "variantKey": "volatility_squeeze:SOLUSDT:4h:NY:p20:ta1.5:sa0.75:tb8",
       "status": "INTERESTING",
@@ -4368,7 +4143,7 @@
         "maxDrawdownPct": 3.68
       },
       "walkForward": {
-        "positiveFolds": 4,
+        "positiveFolds": 3,
         "requiredPositiveFolds": 3,
         "pass": true
       }
@@ -4464,6 +4239,96 @@
       }
     },
     {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
+      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "train": {
+        "trades": 31,
+        "expectancyBps": 59.2,
+        "profitFactor": 1.417,
+        "tStat": 0.808,
+        "maxDrawdownPct": 9.74
+      },
+      "validation": {
+        "trades": 15,
+        "expectancyBps": 84.78,
+        "profitFactor": 1.703,
+        "tStat": 0.927,
+        "maxDrawdownPct": 9.77
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": -60.51,
+        "profitFactor": 0.558,
+        "tStat": -0.776,
+        "maxDrawdownPct": 8.58
+      },
+      "walkForward": {
+        "positiveFolds": 4,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
+      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p55:ta2:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 55,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "train": {
+        "trades": 31,
+        "expectancyBps": 59.2,
+        "profitFactor": 1.417,
+        "tStat": 0.808,
+        "maxDrawdownPct": 9.74
+      },
+      "validation": {
+        "trades": 15,
+        "expectancyBps": 84.78,
+        "profitFactor": 1.703,
+        "tStat": 0.927,
+        "maxDrawdownPct": 9.77
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": -60.51,
+        "profitFactor": 0.558,
+        "tStat": -0.776,
+        "maxDrawdownPct": 8.58
+      },
+      "walkForward": {
+        "positiveFolds": 4,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
       "hypothesisKey": "volatility_squeeze:AVAXUSDT:4h:NY",
       "variantKey": "volatility_squeeze:AVAXUSDT:4h:NY:p20:ta2:sa0.75:tb8",
       "status": "INTERESTING",
@@ -4501,6 +4366,96 @@
         "profitFactor": 0.505,
         "tStat": -0.944,
         "maxDrawdownPct": 12.96
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
+      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p20:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "train": {
+        "trades": 31,
+        "expectancyBps": 79.49,
+        "profitFactor": 1.648,
+        "tStat": 1.181,
+        "maxDrawdownPct": 6.6
+      },
+      "validation": {
+        "trades": 15,
+        "expectancyBps": 95.06,
+        "profitFactor": 1.844,
+        "tStat": 1.113,
+        "maxDrawdownPct": 9.77
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": -69.37,
+        "profitFactor": 0.493,
+        "tStat": -0.949,
+        "maxDrawdownPct": 9.37
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY",
+      "variantKey": "trend_pullback:AVAXUSDT:4h:LONDON_NY:p55:ta1.5:sa0.75:tb8",
+      "status": "INTERESTING",
+      "failureStreak": 0,
+      "failureReason": null,
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 55,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "train": {
+        "trades": 31,
+        "expectancyBps": 79.49,
+        "profitFactor": 1.648,
+        "tStat": 1.181,
+        "maxDrawdownPct": 6.6
+      },
+      "validation": {
+        "trades": 15,
+        "expectancyBps": 95.06,
+        "profitFactor": 1.844,
+        "tStat": 1.113,
+        "maxDrawdownPct": 9.77
+      },
+      "holdout": {
+        "trades": 9,
+        "expectancyBps": -69.37,
+        "profitFactor": 0.493,
+        "tStat": -0.949,
+        "maxDrawdownPct": 9.37
       },
       "walkForward": {
         "positiveFolds": 3,
@@ -4689,51 +4644,6 @@
       }
     },
     {
-      "hypothesisKey": "opening_range_breakout:AVAXUSDT:4h:LONDON",
-      "variantKey": "opening_range_breakout:AVAXUSDT:4h:LONDON:p12:ta2:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "AVAXUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON"
-      },
-      "train": {
-        "trades": 68,
-        "expectancyBps": -11.47,
-        "profitFactor": 0.926,
-        "tStat": -0.267,
-        "maxDrawdownPct": 42.61
-      },
-      "validation": {
-        "trades": 23,
-        "expectancyBps": 18.22,
-        "profitFactor": 1.13,
-        "tStat": 0.251,
-        "maxDrawdownPct": 16.3
-      },
-      "holdout": {
-        "trades": 17,
-        "expectancyBps": 162.49,
-        "profitFactor": 2.843,
-        "tStat": 1.702,
-        "maxDrawdownPct": 7.14
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
       "hypothesisKey": "volatility_squeeze:LINKUSDT:4h:NY",
       "variantKey": "volatility_squeeze:LINKUSDT:4h:NY:p20:ta1.5:sa0.75:tb8",
       "status": "REGIME_DIVERGENCE",
@@ -4771,6 +4681,51 @@
         "profitFactor": 4.454,
         "tStat": 2.275,
         "maxDrawdownPct": 1.6
+      },
+      "walkForward": {
+        "positiveFolds": 2,
+        "requiredPositiveFolds": 3,
+        "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:AVAXUSDT:4h:LONDON",
+      "variantKey": "opening_range_breakout:AVAXUSDT:4h:LONDON:p12:ta2:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 68,
+        "expectancyBps": -11.47,
+        "profitFactor": 0.926,
+        "tStat": -0.267,
+        "maxDrawdownPct": 42.61
+      },
+      "validation": {
+        "trades": 23,
+        "expectancyBps": 18.22,
+        "profitFactor": 1.13,
+        "tStat": 0.251,
+        "maxDrawdownPct": 16.3
+      },
+      "holdout": {
+        "trades": 18,
+        "expectancyBps": 143.02,
+        "profitFactor": 2.526,
+        "tStat": 1.553,
+        "maxDrawdownPct": 7.14
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -4908,9 +4863,9 @@
         "maxDrawdownPct": 1.05
       },
       "walkForward": {
-        "positiveFolds": 3,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
-        "pass": true
+        "pass": false
       }
     },
     {
@@ -5004,6 +4959,51 @@
       }
     },
     {
+      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
+      "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p12:ta2:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "BNBUSDT",
+        "tf": "4h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "train": {
+        "trades": 97,
+        "expectancyBps": -6.57,
+        "profitFactor": 0.932,
+        "tStat": -0.283,
+        "maxDrawdownPct": 28.5
+      },
+      "validation": {
+        "trades": 40,
+        "expectancyBps": 45.11,
+        "profitFactor": 1.554,
+        "tStat": 1.184,
+        "maxDrawdownPct": 8.06
+      },
+      "holdout": {
+        "trades": 26,
+        "expectancyBps": 67.35,
+        "profitFactor": 2.007,
+        "tStat": 1.41,
+        "maxDrawdownPct": 6.19
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
       "hypothesisKey": "failed_breakout:ADAUSDT:1h:ASIA",
       "variantKey": "failed_breakout:ADAUSDT:1h:ASIA:p34:ta1.5:sa0.75:tb8",
       "status": "REGIME_DIVERGENCE",
@@ -5046,51 +5046,6 @@
         "positiveFolds": 1,
         "requiredPositiveFolds": 3,
         "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:BNBUSDT:4h:ASIA",
-      "variantKey": "opening_range_breakout:BNBUSDT:4h:ASIA:p12:ta2:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "BNBUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 97,
-        "expectancyBps": -6.57,
-        "profitFactor": 0.932,
-        "tStat": -0.283,
-        "maxDrawdownPct": 28.5
-      },
-      "validation": {
-        "trades": 40,
-        "expectancyBps": 45.11,
-        "profitFactor": 1.554,
-        "tStat": 1.184,
-        "maxDrawdownPct": 8.06
-      },
-      "holdout": {
-        "trades": 25,
-        "expectancyBps": 56.36,
-        "profitFactor": 1.81,
-        "tStat": 1.165,
-        "maxDrawdownPct": 6.19
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
       }
     },
     {
@@ -5176,6 +5131,96 @@
         "profitFactor": 1.93,
         "tStat": 0.883,
         "maxDrawdownPct": 3.91
+      },
+      "walkForward": {
+        "positiveFolds": 2,
+        "requiredPositiveFolds": 3,
+        "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BTCUSDT:30m:LONDON",
+      "variantKey": "opening_range_breakout:BTCUSDT:30m:LONDON:p12:ta2:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "BTCUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 42,
+        "expectancyBps": -15.57,
+        "profitFactor": 0.449,
+        "tStat": -2.164,
+        "maxDrawdownPct": 7.58
+      },
+      "validation": {
+        "trades": 12,
+        "expectancyBps": 19.28,
+        "profitFactor": 2.34,
+        "tStat": 1.365,
+        "maxDrawdownPct": 1.36
+      },
+      "holdout": {
+        "trades": 12,
+        "expectancyBps": 49.07,
+        "profitFactor": 3.432,
+        "tStat": 1.327,
+        "maxDrawdownPct": 1.74
+      },
+      "walkForward": {
+        "positiveFolds": 1,
+        "requiredPositiveFolds": 3,
+        "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:BTCUSDT:30m:LONDON",
+      "variantKey": "opening_range_breakout:BTCUSDT:30m:LONDON:p20:ta2:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "BTCUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 35,
+        "expectancyBps": -11.97,
+        "profitFactor": 0.56,
+        "tStat": -1.41,
+        "maxDrawdownPct": 5.23
+      },
+      "validation": {
+        "trades": 9,
+        "expectancyBps": 13.93,
+        "profitFactor": 1.91,
+        "tStat": 0.887,
+        "maxDrawdownPct": 1.01
+      },
+      "holdout": {
+        "trades": 12,
+        "expectancyBps": 49.07,
+        "profitFactor": 3.432,
+        "tStat": 1.327,
+        "maxDrawdownPct": 1.74
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -5274,6 +5319,96 @@
       }
     },
     {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:30m:LONDON_NY",
+      "variantKey": "trend_pullback:AVAXUSDT:30m:LONDON_NY:p20:ta1.5:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "train": {
+        "trades": 23,
+        "expectancyBps": -10.8,
+        "profitFactor": 0.736,
+        "tStat": -0.636,
+        "maxDrawdownPct": 6.38
+      },
+      "validation": {
+        "trades": 6,
+        "expectancyBps": 2.44,
+        "profitFactor": 1.062,
+        "tStat": 0.063,
+        "maxDrawdownPct": 1.72
+      },
+      "holdout": {
+        "trades": 7,
+        "expectancyBps": 43.61,
+        "profitFactor": 2.459,
+        "tStat": 1.063,
+        "maxDrawdownPct": 1.71
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
+      "hypothesisKey": "trend_pullback:AVAXUSDT:30m:LONDON_NY",
+      "variantKey": "trend_pullback:AVAXUSDT:30m:LONDON_NY:p55:ta1.5:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "AVAXUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "trend_pullback",
+        "period": 55,
+        "targetAtr": 1.5,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "train": {
+        "trades": 23,
+        "expectancyBps": -10.8,
+        "profitFactor": 0.736,
+        "tStat": -0.636,
+        "maxDrawdownPct": 6.38
+      },
+      "validation": {
+        "trades": 6,
+        "expectancyBps": 2.44,
+        "profitFactor": 1.062,
+        "tStat": 0.063,
+        "maxDrawdownPct": 1.72
+      },
+      "holdout": {
+        "trades": 7,
+        "expectancyBps": 43.61,
+        "profitFactor": 2.459,
+        "tStat": 1.063,
+        "maxDrawdownPct": 1.71
+      },
+      "walkForward": {
+        "positiveFolds": 3,
+        "requiredPositiveFolds": 3,
+        "pass": true
+      }
+    },
+    {
       "hypothesisKey": "failed_breakout:ADAUSDT:1h:ASIA",
       "variantKey": "failed_breakout:ADAUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
       "status": "REGIME_DIVERGENCE",
@@ -5338,16 +5473,16 @@
       },
       "train": {
         "trades": 61,
-        "expectancyBps": -26.97,
-        "profitFactor": 0.618,
-        "tStat": -1.543,
+        "expectancyBps": -23.72,
+        "profitFactor": 0.657,
+        "tStat": -1.349,
         "maxDrawdownPct": 27.27
       },
       "validation": {
-        "trades": 21,
-        "expectancyBps": 11.48,
-        "profitFactor": 1.265,
-        "tStat": 0.434,
+        "trades": 20,
+        "expectancyBps": 6.5,
+        "profitFactor": 1.143,
+        "tStat": 0.238,
         "maxDrawdownPct": 3.79
       },
       "holdout": {
@@ -5382,17 +5517,17 @@
         "session": "LONDON"
       },
       "train": {
-        "trades": 54,
-        "expectancyBps": -26.78,
-        "profitFactor": 0.82,
-        "tStat": -0.588,
+        "trades": 55,
+        "expectancyBps": -29.67,
+        "profitFactor": 0.801,
+        "tStat": -0.662,
         "maxDrawdownPct": 39.98
       },
       "validation": {
-        "trades": 16,
-        "expectancyBps": 12.11,
-        "profitFactor": 1.11,
-        "tStat": 0.178,
+        "trades": 15,
+        "expectancyBps": 25.31,
+        "profitFactor": 1.242,
+        "tStat": 0.355,
         "maxDrawdownPct": 8.61
       },
       "holdout": {
@@ -5404,96 +5539,6 @@
       },
       "walkForward": {
         "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "failed_breakout:SOLUSDT:30m:ALL",
-      "variantKey": "failed_breakout:SOLUSDT:30m:ALL:p34:ta1:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "SOLUSDT",
-        "tf": "30m"
-      },
-      "candidate": {
-        "family": "failed_breakout",
-        "period": 34,
-        "targetAtr": 1,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ALL"
-      },
-      "train": {
-        "trades": 58,
-        "expectancyBps": -3.52,
-        "profitFactor": 0.882,
-        "tStat": -0.419,
-        "maxDrawdownPct": 7.51
-      },
-      "validation": {
-        "trades": 25,
-        "expectancyBps": 8.7,
-        "profitFactor": 1.406,
-        "tStat": 0.762,
-        "maxDrawdownPct": 2.54
-      },
-      "holdout": {
-        "trades": 17,
-        "expectancyBps": 38.28,
-        "profitFactor": 2.64,
-        "tStat": 1.85,
-        "maxDrawdownPct": 3.02
-      },
-      "walkForward": {
-        "positiveFolds": 3,
-        "requiredPositiveFolds": 3,
-        "pass": true
-      }
-    },
-    {
-      "hypothesisKey": "opening_range_breakout:SOLUSDT:4h:LONDON",
-      "variantKey": "opening_range_breakout:SOLUSDT:4h:LONDON:p12:ta2:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "SOLUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "opening_range_breakout",
-        "period": 12,
-        "targetAtr": 2,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON"
-      },
-      "train": {
-        "trades": 70,
-        "expectancyBps": -63.75,
-        "profitFactor": 0.628,
-        "tStat": -1.728,
-        "maxDrawdownPct": 49.51
-      },
-      "validation": {
-        "trades": 26,
-        "expectancyBps": 30.5,
-        "profitFactor": 1.267,
-        "tStat": 0.523,
-        "maxDrawdownPct": 12.49
-      },
-      "holdout": {
-        "trades": 21,
-        "expectancyBps": 38.24,
-        "profitFactor": 1.33,
-        "tStat": 0.536,
-        "maxDrawdownPct": 7.74
-      },
-      "walkForward": {
-        "positiveFolds": 1,
         "requiredPositiveFolds": 3,
         "pass": false
       }
@@ -5531,10 +5576,10 @@
         "maxDrawdownPct": 2.23
       },
       "holdout": {
-        "trades": 5,
-        "expectancyBps": 37.45,
-        "profitFactor": 2.303,
-        "tStat": 0.77,
+        "trades": 6,
+        "expectancyBps": 40.08,
+        "profitFactor": 2.673,
+        "tStat": 1.006,
         "maxDrawdownPct": 1.44
       },
       "walkForward": {
@@ -5576,11 +5621,101 @@
         "maxDrawdownPct": 1.8
       },
       "holdout": {
-        "trades": 5,
-        "expectancyBps": 37.45,
-        "profitFactor": 2.303,
-        "tStat": 0.77,
+        "trades": 6,
+        "expectancyBps": 40.08,
+        "profitFactor": 2.673,
+        "tStat": 1.006,
         "maxDrawdownPct": 1.44
+      },
+      "walkForward": {
+        "positiveFolds": 2,
+        "requiredPositiveFolds": 3,
+        "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "opening_range_breakout:XRPUSDT:1h:LONDON",
+      "variantKey": "opening_range_breakout:XRPUSDT:1h:LONDON:p12:ta2:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "XRPUSDT",
+        "tf": "1h"
+      },
+      "candidate": {
+        "family": "opening_range_breakout",
+        "period": 12,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON"
+      },
+      "train": {
+        "trades": 59,
+        "expectancyBps": -8.68,
+        "profitFactor": 0.821,
+        "tStat": -0.674,
+        "maxDrawdownPct": 8.27
+      },
+      "validation": {
+        "trades": 18,
+        "expectancyBps": 7.36,
+        "profitFactor": 1.167,
+        "tStat": 0.261,
+        "maxDrawdownPct": 2.66
+      },
+      "holdout": {
+        "trades": 29,
+        "expectancyBps": 39.95,
+        "profitFactor": 1.991,
+        "tStat": 1.659,
+        "maxDrawdownPct": 4.72
+      },
+      "walkForward": {
+        "positiveFolds": 2,
+        "requiredPositiveFolds": 3,
+        "pass": false
+      }
+    },
+    {
+      "hypothesisKey": "failed_breakout:SOLUSDT:30m:ALL",
+      "variantKey": "failed_breakout:SOLUSDT:30m:ALL:p34:ta1:sa0.75:tb8",
+      "status": "REGIME_DIVERGENCE",
+      "failureStreak": 0,
+      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
+      "market": {
+        "pair": "SOLUSDT",
+        "tf": "30m"
+      },
+      "candidate": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ALL"
+      },
+      "train": {
+        "trades": 58,
+        "expectancyBps": -5.16,
+        "profitFactor": 0.828,
+        "tStat": -0.64,
+        "maxDrawdownPct": 7.51
+      },
+      "validation": {
+        "trades": 24,
+        "expectancyBps": 7.03,
+        "profitFactor": 1.315,
+        "tStat": 0.597,
+        "maxDrawdownPct": 2.54
+      },
+      "holdout": {
+        "trades": 18,
+        "expectancyBps": 39.11,
+        "profitFactor": 2.774,
+        "tStat": 2.003,
+        "maxDrawdownPct": 3.02
       },
       "walkForward": {
         "positiveFolds": 2,
@@ -5742,24 +5877,24 @@
         "session": "ALL"
       },
       "train": {
-        "trades": 88,
-        "expectancyBps": -46.82,
-        "profitFactor": 0.637,
-        "tStat": -1.634,
+        "trades": 86,
+        "expectancyBps": -45.78,
+        "profitFactor": 0.647,
+        "tStat": -1.561,
         "maxDrawdownPct": 45.71
       },
       "validation": {
-        "trades": 33,
-        "expectancyBps": 51.03,
-        "profitFactor": 1.566,
-        "tStat": 1.037,
+        "trades": 34,
+        "expectancyBps": 44.86,
+        "profitFactor": 1.487,
+        "tStat": 0.932,
         "maxDrawdownPct": 8.09
       },
       "holdout": {
-        "trades": 55,
-        "expectancyBps": 32.69,
-        "profitFactor": 1.439,
-        "tStat": 1.103,
+        "trades": 54,
+        "expectancyBps": 36.23,
+        "profitFactor": 1.497,
+        "tStat": 1.209,
         "maxDrawdownPct": 6.9
       },
       "walkForward": {
@@ -5787,24 +5922,24 @@
         "session": "ALL"
       },
       "train": {
-        "trades": 88,
-        "expectancyBps": -46.82,
-        "profitFactor": 0.637,
-        "tStat": -1.634,
+        "trades": 86,
+        "expectancyBps": -45.78,
+        "profitFactor": 0.647,
+        "tStat": -1.561,
         "maxDrawdownPct": 45.71
       },
       "validation": {
-        "trades": 33,
-        "expectancyBps": 51.03,
-        "profitFactor": 1.566,
-        "tStat": 1.037,
+        "trades": 34,
+        "expectancyBps": 44.86,
+        "profitFactor": 1.487,
+        "tStat": 0.932,
         "maxDrawdownPct": 8.09
       },
       "holdout": {
-        "trades": 55,
-        "expectancyBps": 32.69,
-        "profitFactor": 1.439,
-        "tStat": 1.103,
+        "trades": 54,
+        "expectancyBps": 36.23,
+        "profitFactor": 1.497,
+        "tStat": 1.209,
         "maxDrawdownPct": 6.9
       },
       "walkForward": {
@@ -5814,181 +5949,46 @@
       }
     },
     {
-      "hypothesisKey": "opening_range_breakout:BTCUSDT:4h:LONDON",
-      "variantKey": "opening_range_breakout:BTCUSDT:4h:LONDON:p20:ta1.5:sa0.75:tb8",
+      "hypothesisKey": "opening_range_breakout:DOGEUSDT:30m:LONDON",
+      "variantKey": "opening_range_breakout:DOGEUSDT:30m:LONDON:p20:ta2:sa0.75:tb8",
       "status": "REGIME_DIVERGENCE",
       "failureStreak": 0,
       "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
       "market": {
-        "pair": "BTCUSDT",
-        "tf": "4h"
+        "pair": "DOGEUSDT",
+        "tf": "30m"
       },
       "candidate": {
         "family": "opening_range_breakout",
         "period": 20,
-        "targetAtr": 1.5,
+        "targetAtr": 2,
         "stopAtr": 0.75,
         "timeoutBars": 8,
         "session": "LONDON"
       },
       "train": {
-        "trades": 53,
-        "expectancyBps": -24.07,
-        "profitFactor": 0.706,
-        "tStat": -1.125,
-        "maxDrawdownPct": 18.87
-      },
-      "validation": {
-        "trades": 20,
-        "expectancyBps": 21.23,
-        "profitFactor": 1.368,
-        "tStat": 0.572,
-        "maxDrawdownPct": 4.21
-      },
-      "holdout": {
-        "trades": 20,
-        "expectancyBps": 32.67,
-        "profitFactor": 1.601,
-        "tStat": 0.907,
-        "maxDrawdownPct": 4.84
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "trend_pullback:XRPUSDT:4h:LONDON_NY",
-      "variantKey": "trend_pullback:XRPUSDT:4h:LONDON_NY:p20:ta1.5:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "XRPUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 20,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON_NY"
-      },
-      "train": {
-        "trades": 22,
-        "expectancyBps": -11.58,
-        "profitFactor": 0.888,
-        "tStat": -0.201,
-        "maxDrawdownPct": 17.95
-      },
-      "validation": {
-        "trades": 9,
-        "expectancyBps": 190.95,
-        "profitFactor": 6.078,
-        "tStat": 2.549,
-        "maxDrawdownPct": 2.1
-      },
-      "holdout": {
-        "trades": 19,
-        "expectancyBps": 31.11,
-        "profitFactor": 1.47,
-        "tStat": 0.684,
-        "maxDrawdownPct": 5.36
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "trend_pullback:XRPUSDT:4h:LONDON_NY",
-      "variantKey": "trend_pullback:XRPUSDT:4h:LONDON_NY:p55:ta1.5:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "XRPUSDT",
-        "tf": "4h"
-      },
-      "candidate": {
-        "family": "trend_pullback",
-        "period": 55,
-        "targetAtr": 1.5,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "LONDON_NY"
-      },
-      "train": {
-        "trades": 22,
-        "expectancyBps": -11.58,
-        "profitFactor": 0.888,
-        "tStat": -0.201,
-        "maxDrawdownPct": 17.95
-      },
-      "validation": {
-        "trades": 9,
-        "expectancyBps": 190.95,
-        "profitFactor": 6.078,
-        "tStat": 2.549,
-        "maxDrawdownPct": 2.1
-      },
-      "holdout": {
-        "trades": 19,
-        "expectancyBps": 31.11,
-        "profitFactor": 1.47,
-        "tStat": 0.684,
-        "maxDrawdownPct": 5.36
-      },
-      "walkForward": {
-        "positiveFolds": 2,
-        "requiredPositiveFolds": 3,
-        "pass": false
-      }
-    },
-    {
-      "hypothesisKey": "failed_breakout:BNBUSDT:15m:ASIA",
-      "variantKey": "failed_breakout:BNBUSDT:15m:ASIA:p20:ta1:sa0.75:tb8",
-      "status": "REGIME_DIVERGENCE",
-      "failureStreak": 0,
-      "failureReason": "NEGATIVE_TRAIN_EXPECTANCY",
-      "market": {
-        "pair": "BNBUSDT",
-        "tf": "15m"
-      },
-      "candidate": {
-        "family": "failed_breakout",
-        "period": 20,
-        "targetAtr": 1,
-        "stopAtr": 0.75,
-        "timeoutBars": 8,
-        "session": "ASIA"
-      },
-      "train": {
-        "trades": 24,
-        "expectancyBps": -18.16,
-        "profitFactor": 0.287,
-        "tStat": -3.02,
-        "maxDrawdownPct": 4.7
+        "trades": 40,
+        "expectancyBps": -4.57,
+        "profitFactor": 0.88,
+        "tStat": -0.33,
+        "maxDrawdownPct": 8.48
       },
       "validation": {
         "trades": 6,
-        "expectancyBps": 10.45,
-        "profitFactor": 1.692,
-        "tStat": 0.508,
-        "maxDrawdownPct": 0.48
+        "expectancyBps": 14.24,
+        "profitFactor": 1.511,
+        "tStat": 0.446,
+        "maxDrawdownPct": 1.67
       },
       "holdout": {
-        "trades": 5,
-        "expectancyBps": 28.17,
-        "profitFactor": 4.523,
-        "tStat": 1.299,
-        "maxDrawdownPct": 0.4
+        "trades": 12,
+        "expectancyBps": 33.31,
+        "profitFactor": 1.93,
+        "tStat": 0.906,
+        "maxDrawdownPct": 3.48
       },
       "walkForward": {
-        "positiveFolds": 1,
+        "positiveFolds": 2,
         "requiredPositiveFolds": 3,
         "pass": false
       }
@@ -6012,6 +6012,10 @@
       "mutation": "Mutate failed_breakout on AVAXUSDT 1h ASIA; preserve costs and sealed holdout."
     },
     {
+      "parent": "failed_breakout:AVAXUSDT:4h:ALL:p20:ta1.5:sa0.75:tb8",
+      "mutation": "Mutate failed_breakout on AVAXUSDT 4h ALL; preserve costs and sealed holdout."
+    },
+    {
       "parent": "volatility_squeeze:AVAXUSDT:4h:ASIA:p20:ta2:sa0.75:tb8",
       "mutation": "Mutate volatility_squeeze on AVAXUSDT 4h ASIA; preserve costs and sealed holdout."
     },
@@ -6022,10 +6026,6 @@
     {
       "parent": "trend_pullback:ADAUSDT:30m:ASIA:p55:ta2:sa0.75:tb8",
       "mutation": "Mutate trend_pullback on ADAUSDT 30m ASIA; preserve costs and sealed holdout."
-    },
-    {
-      "parent": "opening_range_breakout:XRPUSDT:4h:LONDON:p12:ta2:sa0.75:tb8",
-      "mutation": "Mutate opening_range_breakout on XRPUSDT 4h LONDON; preserve costs and sealed holdout."
     }
   ]
 }
