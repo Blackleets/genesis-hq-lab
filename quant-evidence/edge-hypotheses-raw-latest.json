@@ -6,7 +6,7 @@
   "liveOrders": false,
   "executionAuthority": false,
   "capitalEligible": false,
-  "completedAt": "2026-12-08T02:36:46.796Z",
+  "completedAt": "2026-12-08T15:58:09.953Z",
   "methodology": {
     "selectionUsesHoldout": false,
     "balancedNeighborhood": true,
@@ -20,8 +20,8 @@
   },
   "sourceVerdict": "PAPER_CANDIDATE_FOUND",
   "sourcePoolSize": 120,
-  "eligibleHypotheses": 0,
-  "queueSize": 0,
+  "eligibleHypotheses": 2,
+  "queueSize": 16,
   "deepOverrides": [
     {
       "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
@@ -7313,6 +7313,951 @@
       "reason": "Family exhausted its one-shot holdout audit budget without a pass. Do not keep fishing the same holdout."
     }
   ],
-  "focus": null,
-  "queue": []
+  "focus": {
+    "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+    "variantKey": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+    "market": {
+      "pair": "LINKUSDT",
+      "tf": "1h"
+    },
+    "candidate": {
+      "family": "failed_breakout",
+      "period": 34,
+      "targetAtr": 1,
+      "stopAtr": 0.75,
+      "timeoutBars": 8,
+      "session": "ASIA"
+    },
+    "status": "INTERESTING",
+    "researchScore": 73.74,
+    "sentinelCritique": [
+      "TRAIN_SAMPLE_THIN",
+      "VALIDATION_SAMPLE_THIN",
+      "HOLDOUT_SAMPLE_THIN",
+      "LOW_HOLDOUT_TSTAT",
+      "WEAK_HOLDOUT_PROFIT_FACTOR",
+      "WALK_FORWARD_UNSTABLE",
+      "NEGATIVE_HOLDOUT_EXPECTANCY"
+    ]
+  },
+  "queue": [
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8:control",
+      "role": "CONTROL",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Control replay of the best parent for this independent hypothesis. It prevents data drift from being mistaken for parameter improvement.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Control must remain directionally consistent on train and validation; otherwise pause mutations and diagnose regime/data drift.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p30:ta1:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 30,
+        "targetAtr": 1,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta0.75:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 0.75,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb6",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1,
+        "stopAtr": 0.75,
+        "timeoutBars": 6,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1.25:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1.25,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p38:ta1:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 38,
+        "targetAtr": 1,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.6:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1,
+        "stopAtr": 0.6,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.9:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1,
+        "stopAtr": 0.9,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb12",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 34,
+        "targetAtr": 1,
+        "stopAtr": 0.75,
+        "timeoutBars": 12,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p30:ta0.75:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 30,
+        "targetAtr": 0.75,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "failed_breakout:LINKUSDT:1h:ASIA:p30:ta1:sa0.6:tb8",
+      "role": "MUTATION",
+      "priority": "P1",
+      "parentVariant": "failed_breakout:LINKUSDT:1h:ASIA:p34:ta1:sa0.75:tb8",
+      "hypothesisKey": "failed_breakout:LINKUSDT:1h:ASIA",
+      "market": {
+        "pair": "LINKUSDT",
+        "tf": "1h"
+      },
+      "spec": {
+        "family": "failed_breakout",
+        "period": 30,
+        "targetAtr": 1,
+        "stopAtr": 0.6,
+        "timeoutBars": 8,
+        "session": "ASIA"
+      },
+      "rationale": "Train and validation are directionally consistent; test balanced nearby parameters without using holdout for selection.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "LOW_HOLDOUT_TSTAT",
+        "WEAK_HOLDOUT_PROFIT_FACTOR",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_HOLDOUT_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": 0.02,
+          "profitFactor": 1,
+          "tStat": 0.001,
+          "maxDrawdownPct": 3.83
+        },
+        "validation": {
+          "trades": 7,
+          "expectancyBps": 6.98,
+          "profitFactor": 1.112,
+          "tStat": 0.116,
+          "maxDrawdownPct": 2.74
+        },
+        "holdout": {
+          "trades": 7,
+          "expectancyBps": -72.62,
+          "profitFactor": 0.216,
+          "tStat": -1.923,
+          "maxDrawdownPct": 5.97
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8:control",
+      "role": "CONTROL",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Control replay of the best parent for this independent hypothesis. It prevents data drift from being mistaken for parameter improvement.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Control must remain directionally consistent on train and validation; otherwise pause mutations and diagnose regime/data drift.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p30:ta2:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 30,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta1.75:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 1.75,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb6",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 6,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2.25:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2.25,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    }
+  ]
 }

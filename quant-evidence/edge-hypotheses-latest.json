@@ -6,8 +6,8 @@
   "liveOrders": false,
   "executionAuthority": false,
   "capitalEligible": false,
-  "completedAt": "2026-12-08T02:36:48.198Z",
-  "sourceCompletedAt": "2026-12-08T02:36:46.796Z",
+  "completedAt": "2026-12-08T15:58:14.367Z",
+  "sourceCompletedAt": "2026-12-08T15:58:09.953Z",
   "governedBy": "edge_discovery_governor_v1",
   "methodology": {
     "holdoutNeverSelectsMutations": true,
@@ -19,6 +19,287 @@
     "maxQueue": 24,
     "maxPerHypothesis": 5
   },
-  "queueSize": 0,
-  "queue": []
+  "queueSize": 5,
+  "queue": [
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8:control",
+      "role": "CONTROL",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Control replay of the best parent for this independent hypothesis. It prevents data drift from being mistaken for parameter improvement.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Control must remain directionally consistent on train and validation; otherwise pause mutations and diagnose regime/data drift.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p30:ta2:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 30,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta1.75:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 1.75,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb6",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 6,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2.25:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "volatility_squeeze:ADAUSDT:15m:NY:p34:ta2:sa0.75:tb8",
+      "hypothesisKey": "volatility_squeeze:ADAUSDT:15m:NY",
+      "market": {
+        "pair": "ADAUSDT",
+        "tf": "15m"
+      },
+      "spec": {
+        "family": "volatility_squeeze",
+        "period": 34,
+        "targetAtr": 2.25,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 16,
+          "expectancyBps": -30.51,
+          "profitFactor": 0.337,
+          "tStat": -2.007,
+          "maxDrawdownPct": 5.78
+        },
+        "validation": {
+          "trades": 9,
+          "expectancyBps": 17.56,
+          "profitFactor": 1.571,
+          "tStat": 0.599,
+          "maxDrawdownPct": 1.35
+        },
+        "holdout": {
+          "trades": 3,
+          "expectancyBps": 46.55,
+          "profitFactor": 4.434,
+          "tStat": 1.05,
+          "maxDrawdownPct": 0.41
+        },
+        "walkForward": {
+          "positiveFolds": 2,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    }
+  ]
 }
