@@ -5,33 +5,35 @@
   "liveOrders": false,
   "executionAuthority": false,
   "capitalEligible": false,
-  "completedAt": "2026-12-11T06:11:38.968Z",
+  "completedAt": "2026-12-12T01:55:31.656Z",
   "summary": {
     "hypotheses": 432,
-    "paperCandidates": 7,
-    "interesting": 82,
-    "regimeDivergence": 343,
-    "killed": 205
+    "paperCandidates": 9,
+    "interesting": 74,
+    "regimeDivergence": 334,
+    "killed": 292
   },
   "rules": [
     {
-      "hypothesisKey": "opening_range_breakout:ADAUSDT:4h:LONDON",
+      "hypothesisKey": "trend_pullback:ADAUSDT:30m:ASIA",
       "total": 4,
-      "interesting": 1,
+      "interesting": 0,
       "regimeDivergence": 0,
-      "paper": 3,
+      "paper": 4,
       "reasons": {},
       "dominantFailure": null,
       "action": "PROMOTE_TO_FORWARD_PAPER"
     },
     {
-      "hypothesisKey": "trend_pullback:ADAUSDT:30m:ASIA",
+      "hypothesisKey": "opening_range_breakout:ADAUSDT:4h:LONDON",
       "total": 4,
-      "interesting": 2,
+      "interesting": 0,
       "regimeDivergence": 0,
-      "paper": 2,
-      "reasons": {},
-      "dominantFailure": null,
+      "paper": 3,
+      "reasons": {
+        "NEGATIVE_VALIDATION_EXPECTANCY": 1
+      },
+      "dominantFailure": "NEGATIVE_VALIDATION_EXPECTANCY",
       "action": "PROMOTE_TO_FORWARD_PAPER"
     },
     {
@@ -183,18 +185,6 @@
       "action": "MUTATE_AND_RETEST"
     },
     {
-      "hypothesisKey": "volatility_squeeze:XRPUSDT:30m:NY",
-      "total": 4,
-      "interesting": 2,
-      "regimeDivergence": 2,
-      "paper": 0,
-      "reasons": {
-        "NEGATIVE_TRAIN_EXPECTANCY": 2
-      },
-      "dominantFailure": "NEGATIVE_TRAIN_EXPECTANCY",
-      "action": "MUTATE_AND_RETEST"
-    },
-    {
       "hypothesisKey": "opening_range_breakout:LINKUSDT:4h:ASIA",
       "total": 4,
       "interesting": 2,
@@ -214,7 +204,7 @@
       "paper": 0,
       "reasons": {
         "NEGATIVE_TRAIN_EXPECTANCY": 1,
-        "NEGATIVE_HOLDOUT_EXPECTANCY": 1
+        "THREE_FAILED_GENERATIONS": 1
       },
       "dominantFailure": "NEGATIVE_TRAIN_EXPECTANCY",
       "action": "MUTATE_AND_RETEST"
@@ -227,7 +217,7 @@
       "paper": 0,
       "reasons": {
         "NEGATIVE_TRAIN_EXPECTANCY": 1,
-        "NEGATIVE_HOLDOUT_EXPECTANCY": 1
+        "THREE_FAILED_GENERATIONS": 1
       },
       "dominantFailure": "NEGATIVE_TRAIN_EXPECTANCY",
       "action": "MUTATE_AND_RETEST"
@@ -264,14 +254,27 @@
       "regimeDivergence": 0,
       "paper": 0,
       "reasons": {
+        "NEGATIVE_TRAIN_EXPECTANCY": 1,
+        "THREE_FAILED_GENERATIONS": 1
+      },
+      "dominantFailure": "NEGATIVE_TRAIN_EXPECTANCY",
+      "action": "MUTATE_AND_RETEST"
+    },
+    {
+      "hypothesisKey": "volatility_squeeze:AVAXUSDT:4h:ALL",
+      "total": 4,
+      "interesting": 2,
+      "regimeDivergence": 0,
+      "paper": 0,
+      "reasons": {
         "NEGATIVE_VALIDATION_EXPECTANCY": 1,
-        "NEGATIVE_TRAIN_EXPECTANCY": 1
+        "THREE_FAILED_GENERATIONS": 1
       },
       "dominantFailure": "NEGATIVE_VALIDATION_EXPECTANCY",
       "action": "MUTATE_AND_RETEST"
     },
     {
-      "hypothesisKey": "volatility_squeeze:AVAXUSDT:4h:ALL",
+      "hypothesisKey": "failed_breakout:BNBUSDT:1h:ALL",
       "total": 4,
       "interesting": 2,
       "regimeDivergence": 0,
