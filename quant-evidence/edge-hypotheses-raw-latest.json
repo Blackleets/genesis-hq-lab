@@ -6,7 +6,7 @@
   "liveOrders": false,
   "executionAuthority": false,
   "capitalEligible": false,
-  "completedAt": "2026-12-13T08:54:28.073Z",
+  "completedAt": "2026-12-14T03:59:53.092Z",
   "methodology": {
     "selectionUsesHoldout": false,
     "balancedNeighborhood": true,
@@ -20,8 +20,8 @@
   },
   "sourceVerdict": "PAPER_CANDIDATE_FOUND",
   "sourcePoolSize": 120,
-  "eligibleHypotheses": 0,
-  "queueSize": 0,
+  "eligibleHypotheses": 1,
+  "queueSize": 5,
   "deepOverrides": [
     {
       "hypothesisKey": "opening_range_breakout:BTCUSDT:1h:LONDON",
@@ -7415,6 +7415,311 @@
       "reason": "Family exhausted its one-shot holdout audit budget without a pass. Do not keep fishing the same holdout."
     }
   ],
-  "focus": null,
-  "queue": []
+  "focus": {
+    "hypothesisKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY",
+    "variantKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8",
+    "market": {
+      "pair": "DOGEUSDT",
+      "tf": "30m"
+    },
+    "candidate": {
+      "family": "trend_pullback",
+      "period": 20,
+      "targetAtr": 2,
+      "stopAtr": 0.75,
+      "timeoutBars": 8,
+      "session": "LONDON_NY"
+    },
+    "status": "REGIME_DIVERGENCE",
+    "researchScore": 28.31,
+    "sentinelCritique": [
+      "TRAIN_SAMPLE_THIN",
+      "VALIDATION_SAMPLE_THIN",
+      "HOLDOUT_SAMPLE_THIN",
+      "WALK_FORWARD_UNSTABLE",
+      "NEGATIVE_TRAIN_EXPECTANCY"
+    ]
+  },
+  "queue": [
+    {
+      "id": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8:control",
+      "role": "CONTROL",
+      "priority": "P2",
+      "parentVariant": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY",
+      "market": {
+        "pair": "DOGEUSDT",
+        "tf": "30m"
+      },
+      "spec": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "rationale": "Control replay of the best parent for this independent hypothesis. It prevents data drift from being mistaken for parameter improvement.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Control must remain directionally consistent on train and validation; otherwise pause mutations and diagnose regime/data drift.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 28,
+          "expectancyBps": -35.47,
+          "profitFactor": 0.288,
+          "tStat": -2.845,
+          "maxDrawdownPct": 9.93
+        },
+        "validation": {
+          "trades": 10,
+          "expectancyBps": 14.02,
+          "profitFactor": 1.502,
+          "tStat": 0.544,
+          "maxDrawdownPct": 0.92
+        },
+        "holdout": {
+          "trades": 11,
+          "expectancyBps": 36.44,
+          "profitFactor": 2.044,
+          "tStat": 1.001,
+          "maxDrawdownPct": 1.65
+        },
+        "walkForward": {
+          "positiveFolds": 1,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p16:ta2:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY",
+      "market": {
+        "pair": "DOGEUSDT",
+        "tf": "30m"
+      },
+      "spec": {
+        "family": "trend_pullback",
+        "period": 16,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 28,
+          "expectancyBps": -35.47,
+          "profitFactor": 0.288,
+          "tStat": -2.845,
+          "maxDrawdownPct": 9.93
+        },
+        "validation": {
+          "trades": 10,
+          "expectancyBps": 14.02,
+          "profitFactor": 1.502,
+          "tStat": 0.544,
+          "maxDrawdownPct": 0.92
+        },
+        "holdout": {
+          "trades": 11,
+          "expectancyBps": 36.44,
+          "profitFactor": 2.044,
+          "tStat": 1.001,
+          "maxDrawdownPct": 1.65
+        },
+        "walkForward": {
+          "positiveFolds": 1,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta1.75:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY",
+      "market": {
+        "pair": "DOGEUSDT",
+        "tf": "30m"
+      },
+      "spec": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 1.75,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 28,
+          "expectancyBps": -35.47,
+          "profitFactor": 0.288,
+          "tStat": -2.845,
+          "maxDrawdownPct": 9.93
+        },
+        "validation": {
+          "trades": 10,
+          "expectancyBps": 14.02,
+          "profitFactor": 1.502,
+          "tStat": 0.544,
+          "maxDrawdownPct": 0.92
+        },
+        "holdout": {
+          "trades": 11,
+          "expectancyBps": 36.44,
+          "profitFactor": 2.044,
+          "tStat": 1.001,
+          "maxDrawdownPct": 1.65
+        },
+        "walkForward": {
+          "positiveFolds": 1,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb6",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY",
+      "market": {
+        "pair": "DOGEUSDT",
+        "tf": "30m"
+      },
+      "spec": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 2,
+        "stopAtr": 0.75,
+        "timeoutBars": 6,
+        "session": "LONDON_NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 28,
+          "expectancyBps": -35.47,
+          "profitFactor": 0.288,
+          "tStat": -2.845,
+          "maxDrawdownPct": 9.93
+        },
+        "validation": {
+          "trades": 10,
+          "expectancyBps": 14.02,
+          "profitFactor": 1.502,
+          "tStat": 0.544,
+          "maxDrawdownPct": 0.92
+        },
+        "holdout": {
+          "trades": 11,
+          "expectancyBps": 36.44,
+          "profitFactor": 2.044,
+          "tStat": 1.001,
+          "maxDrawdownPct": 1.65
+        },
+        "walkForward": {
+          "positiveFolds": 1,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    },
+    {
+      "id": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2.25:sa0.75:tb8",
+      "role": "MUTATION",
+      "priority": "P2",
+      "parentVariant": "trend_pullback:DOGEUSDT:30m:LONDON_NY:p20:ta2:sa0.75:tb8",
+      "hypothesisKey": "trend_pullback:DOGEUSDT:30m:LONDON_NY",
+      "market": {
+        "pair": "DOGEUSDT",
+        "tf": "30m"
+      },
+      "spec": {
+        "family": "trend_pullback",
+        "period": 20,
+        "targetAtr": 2.25,
+        "stopAtr": 0.75,
+        "timeoutBars": 8,
+        "session": "LONDON_NY"
+      },
+      "rationale": "Recent validation improved while prior regime did not. Retest only as a regime-specific hypothesis.",
+      "sentinelCritique": [
+        "TRAIN_SAMPLE_THIN",
+        "VALIDATION_SAMPLE_THIN",
+        "HOLDOUT_SAMPLE_THIN",
+        "WALK_FORWARD_UNSTABLE",
+        "NEGATIVE_TRAIN_EXPECTANCY"
+      ],
+      "expectedFalsification": "Reject if train/validation expectancy loses sign, validation PF < 1.05, or walk-forward stability deteriorates. Holdout is not consulted for mutation selection.",
+      "sourceEvidence": {
+        "train": {
+          "trades": 28,
+          "expectancyBps": -35.47,
+          "profitFactor": 0.288,
+          "tStat": -2.845,
+          "maxDrawdownPct": 9.93
+        },
+        "validation": {
+          "trades": 10,
+          "expectancyBps": 14.02,
+          "profitFactor": 1.502,
+          "tStat": 0.544,
+          "maxDrawdownPct": 0.92
+        },
+        "holdout": {
+          "trades": 11,
+          "expectancyBps": 36.44,
+          "profitFactor": 2.044,
+          "tStat": 1.001,
+          "maxDrawdownPct": 1.65
+        },
+        "walkForward": {
+          "positiveFolds": 1,
+          "requiredPositiveFolds": 3,
+          "pass": false
+        }
+      }
+    }
+  ]
 }
