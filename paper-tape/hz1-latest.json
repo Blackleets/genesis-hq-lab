@@ -1,54 +1,66 @@
 {
-  "ts": "2026-12-18T02:10:12.726Z",
+  "ts": "2026-12-18T08:29:52.881Z",
   "liveOff": true,
   "paper": true,
   "go": false,
   "hz": 1,
   "tickers": 556,
-  "preQuote": 10,
+  "preQuote": 9,
   "full": 4,
   "quoted": 0,
   "quotedNames": [],
   "filled": 0,
   "paperPnl": 0,
   "reasons": {
-    "TAPE_PENDING": 4
+    "TAPE_PENDING": 2,
+    "VPIN_HALT": 1,
+    "WOULD_CROSS": 1
   },
-  "ms": 662,
+  "ms": 1345,
   "scored": [
     {
+      "symbol": "MUBARAK-USDT-SWAP",
+      "preH": 0.14731571201954097,
+      "spread": 11.849473462912975,
+      "quote": false,
+      "reason": "TAPE_PENDING"
+    },
+    {
+      "symbol": "APR-USDT-SWAP",
+      "preH": -0.054114994363182234,
+      "spread": 11.273957158962338,
+      "quote": false,
+      "reason": "TAPE_PENDING"
+    },
+    {
       "symbol": "SOFTBANK-USDT-SWAP",
-      "preH": -0.04891815616165651,
-      "spread": 11.288805268109554,
+      "preH": -0.0769661871846079,
+      "spread": 11.208668036615407,
       "quote": false,
-      "reason": "TAPE_PENDING"
-    },
-    {
-      "symbol": "XDP-USDT-SWAP",
-      "preH": -0.1124854849299739,
-      "spread": 11.107184328771504,
-      "quote": false,
-      "reason": "TAPE_PENDING"
-    },
-    {
-      "symbol": "GIGGLE-USDT-SWAP",
-      "preH": -0.1685823754790099,
-      "spread": 10.9469074986314,
-      "quote": false,
-      "reason": "TAPE_PENDING"
+      "reason": "VPIN_HALT",
+      "harvestBps": null,
+      "vpin": 0.7744,
+      "fillCount": 0,
+      "netPnl": 0,
+      "captureReason": "VPIN_HALT"
     },
     {
       "symbol": "EDGE-USDT-SWAP",
-      "preH": -0.2566844919790219,
-      "spread": 10.695187165774223,
+      "preH": -0.19151251360163268,
+      "spread": 10.88139281828105,
       "quote": false,
-      "reason": "TAPE_PENDING"
+      "reason": "WOULD_CROSS",
+      "harvestBps": null,
+      "vpin": 0.8456,
+      "fillCount": 0,
+      "netPnl": 0,
+      "captureReason": "WOULD_CROSS"
     }
   ],
   "intersection": {
-    "liquid": 248,
-    "hGe": 10,
-    "band": 156,
+    "liquid": 240,
+    "hGe": 9,
+    "band": 136,
     "both": 0
   },
   "formula": "H=spread*0.35-4bps; width is a toxicity prior. Kalman+VPIN+GLFT. not a GO."
