@@ -1,54 +1,60 @@
 {
-  "ts": "2026-12-20T00:11:02.694Z",
+  "ts": "2026-12-20T05:21:25.303Z",
   "liveOff": true,
   "paper": true,
   "go": false,
   "hz": 1,
   "tickers": 556,
-  "preQuote": 7,
+  "preQuote": 4,
   "full": 4,
   "quoted": 0,
   "quotedNames": [],
   "filled": 0,
   "paperPnl": 0,
   "reasons": {
-    "TAPE_PENDING": 4
+    "TAPE_PENDING": 3,
+    "WOULD_CROSS": 1
   },
-  "ms": 966,
+  "ms": 1065,
   "scored": [
     {
-      "symbol": "CRO-USDT-SWAP",
-      "preH": 0.04975412207169683,
-      "spread": 11.570726063061992,
+      "symbol": "CNPY-USDT-SWAP",
+      "preH": -0.04296212549506562,
+      "spread": 11.305822498585528,
       "quote": false,
       "reason": "TAPE_PENDING"
     },
     {
-      "symbol": "XDP-USDT-SWAP",
-      "preH": 0.020677771395702038,
-      "spread": 11.487650775416292,
+      "symbol": "DGAI-USDT-SWAP",
+      "preH": -0.04128375512501048,
+      "spread": 11.31061784249997,
+      "quote": false,
+      "reason": "TAPE_PENDING"
+    },
+    {
+      "symbol": "SSV-USDT-SWAP",
+      "preH": -0.13473219215902477,
+      "spread": 11.043622308117072,
       "quote": false,
       "reason": "TAPE_PENDING"
     },
     {
       "symbol": "ATOM-USDT-SWAP",
-      "preH": -0.43402954661232496,
-      "spread": 10.188487009679072,
+      "preH": -0.34846113719352845,
+      "spread": 10.432968179447062,
       "quote": false,
-      "reason": "TAPE_PENDING"
-    },
-    {
-      "symbol": "BEAT-USDT-SWAP",
-      "preH": -0.7472118959109135,
-      "spread": 9.29368029739739,
-      "quote": false,
-      "reason": "TAPE_PENDING"
+      "reason": "WOULD_CROSS",
+      "harvestBps": null,
+      "vpin": 0.8683,
+      "fillCount": 0,
+      "netPnl": 0,
+      "captureReason": "WOULD_CROSS"
     }
   ],
   "intersection": {
-    "liquid": 185,
-    "hGe": 7,
-    "band": 111,
+    "liquid": 167,
+    "hGe": 4,
+    "band": 94,
     "both": 0
   },
   "formula": "H=spread*0.35-4bps; width is a toxicity prior. Kalman+VPIN+GLFT. not a GO."
